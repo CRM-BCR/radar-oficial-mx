@@ -27,8 +27,9 @@
     "conavi", "casa", "hogar", "modulos", "beneficiari", "derechohabientes", "dispersion", "deposito", "cobro", "llave mx"];
   const BENEFICIO = ["pago", "registro", "inscripcion", "entrega", "tarjeta", "calendario", "convocatoria", "folio",
     "resultados", "modulos", "beca", "pension", "vivienda", "deposito", "dispersion", "cobro", "requisitos"];
+  const NO_APOYO = ["registro electronico", "contractual", "revision contractual", "premian", "concurso", "robotica", "salario minimo", "empleo formal"];
   const FUTURO = ["se realizara", "proximamente", "iniciara", "arrancara", "sera", "seran", "se entregaran",
-    "se abrira", "a partir del", "a partir de", "en 2027", "para 2027", "anuncia", "anuncio", "presentara", "prevé", "preve"];
+    "se abrira", "a partir del", "a partir de", "en 2027", "para 2027", "2027,", "anuncia", "anuncio", "presentara", "prevé", "preve"];
   const ANG = {
     pago: ["pago", "deposit", "cobr", "calendario", "dispers"],
     registro: ["registr", "inscrib", "inscripcion", "convocatoria", "solicitud"],
@@ -195,8 +196,8 @@
       if (exc.length) { estado = "descartado"; tipo = "Fuera de las reglas (" + exc.join(", ") + ")"; }
       else if (!c.abierto) { estado = "porconfirmar"; tipo = "No se pudo abrir el comunicado"; }
       else if (c.fecha && c.fecha.getFullYear() < year && hoy - c.fecha > 20 * 864e5) { estado = "descartado"; tipo = "Comunicado de un año anterior"; }
-      else if (!ben.length) { estado = "porconfirmar"; tipo = "Tema oficial sin trámite o pago concreto"; }
-      else if (fut.length && !/\b\d{1,2} (de|al) [a-z]+/.test(nz(cuerpo))) { estado = "anunciado"; tipo = "Anuncio oficial, sin fechas publicadas"; }
+      else if (!has(nz(c.titulo), BENEFICIO).length || has(nz(c.titulo), NO_APOYO).length) { estado = "porconfirmar"; tipo = "Noticia oficial sin trámite, pago ni registro de apoyo"; }
+      else if (has(nz(c.titulo), FUTURO).length || (fut.length && !/\b\d{1,2} (de|al) [a-z]+/.test(nz(cuerpo)))) { estado = "anunciado"; tipo = "Anuncio oficial, sin fechas publicadas"; }
       else { estado = "confirmado"; tipo = /registr|inscrip|convocatoria/.test(t) ? "Registro / convocatoria" : /pago|deposit|calendario|dispers|cobr/.test(t) ? "Pago" : /entrega|tarjeta/.test(t) ? "Entrega" : /resultado|folio/.test(t) ? "Resultados" : "Comunicado"; }
 
       const ms = montos(cuerpo);
@@ -227,7 +228,7 @@
 
     // trampas: comunicados viejos cuyo título parece de este mes
     const mesHoy = MESES[hoy.getMonth()];
-    const trampas = viejos.filter(v => nz(v.titulo).includes(mesHoy) && has(nz(v.titulo), BENEFICIO).length).slice(0, 2);
+    const trampas = viejos.filter(v => v.fecha.getFullYear() < hoy.getFullYear() && nz(v.titulo).includes(mesHoy) && has(nz(v.titulo), BENEFICIO).length).slice(0, 2);
     for (const v of trampas) {
       const id = slug(v.titulo);
       if (items.some(i => i.id === id)) continue;
