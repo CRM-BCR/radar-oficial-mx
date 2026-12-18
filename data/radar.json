@@ -1,5 +1,5 @@
 {
- "corte": "jueves, 17 de diciembre de 2026, 10:14 p.m. CDMX",
+ "corte": "jueves, 17 de diciembre de 2026, 10:15 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -688,7 +688,7 @@
    "n_items": 9
   },
   {
-   "n": "Presidencia",
+   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -698,7 +698,7 @@
    "n_items": 9
   },
   {
-   "n": "Bienestar",
+   "n": "SEP",
    "ok": true,
    "n_items": 9
   },
@@ -708,23 +708,23 @@
    "n_items": 9
   },
   {
-   "n": "STPS",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Sedatu",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "SEP",
+   "n": "Presidencia",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "STPS",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-18T04:14:48.609Z",
+ "generado": "2026-12-18T04:15:14.683Z",
  "duracion_s": 1,
- "run": "50223163455",
+ "run": "50223234286",
  "quien": "Katherine"
 }
