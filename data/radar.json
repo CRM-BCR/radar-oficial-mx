@@ -1,6 +1,6 @@
 {
- "corte": "jueves, 17 de diciembre de 2026, 7:19 p.m. CDMX",
- "alerta": "Trampa: circula \"En todo el país se realiza del 3 al 27 de noviembre el pago de los Programas de Bienestar correspondiente al bimestre noviembre-diciembre\", pero el comunicado es de 2026.",
+ "corte": "jueves, 17 de diciembre de 2026, 7:21 p.m. CDMX",
+ "alerta": "",
  "top": [
   {
    "n": 1,
@@ -70,44 +70,14 @@
    "titulo": "En 2027, serán más de 63 mil mdp para la Pensión para Personas con Discapacidad y 900 mdp en becas de rehabilitación en Teletón",
    "alcance": "Nacional",
    "lugar": "",
-   "estado": "confirmado",
-   "tipo": "Entrega",
+   "estado": "anunciado",
+   "tipo": "Anuncio oficial, sin fechas publicadas",
    "fecha": "3 dic 2026",
    "dato": "En el marco del Día Internacional de las Personas con Discapacidad, la Presidenta de México, Claudia Sheinbaum Pardo, informó que en 2027 se destinarán más de 63 mil millones de pesos (mdp) a la Pensión Universal para Personas con Discapacidad, así como 900 mdp en becas para que niñas, niños y jóvenes asistan a terapias de… Montos que dice el comunicado: 63 mil millones de pesos, 900 millones de pesos, 3 mil 300 pesos, 9 mil 582 pesos.",
    "url": "https://www.gob.mx/bienestar/prensa/en-2027-seran-mas-de-63-mil-mdp-para-la-pension-para-personas-con-discapacidad-y-900-mdp-en-becas-de-rehabilitacion-en-teleton",
    "url2": "",
-   "angulo": "Ángulo sugerido: monto.",
+   "angulo": "Ángulo sugerido: monto, sin decir que ya hay registro.",
    "fuente": "Bienestar"
-  },
-  {
-   "id": "establece-secretaria-del-trabajo-disposiciones-para-implemen",
-   "agregado": "2026-12-18",
-   "titulo": "Establece Secretaria del Trabajo disposiciones para implementar el Registro Electrónico de la Jornada Laboral",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "confirmado",
-   "tipo": "Registro / convocatoria",
-   "fecha": "16 dic 2026",
-   "dato": "La Secretaría del Trabajo y Previsión Social (STPS) publicó en el Diario Oficial de la Federación (DOF) las Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral, instrumento que establece las condiciones para documentar de manera confiable el tiempo… De acuerdo con las disposiciones, los sistemas electrónicos deberán registrar la fecha y hora de inicio y conclusión de la jornada, las horas ordinarias y extraordinarias, así como las incidencias y, en su caso, los periodos de descanso. La información deberá permitir identificar tanto a la persona empleadora por nombre o razón… Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/stps/prensa/establece-secretaria-del-trabajo-disposiciones-para-implementar-el-registro-electronico-de-la-jornada-laboral",
-   "url2": "",
-   "angulo": "Ángulo sugerido: fechas de pago.",
-   "fuente": "STPS"
-  },
-  {
-   "id": "entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-",
-   "agregado": "2026-12-18",
-   "titulo": "Entre trazos, serigrafía y memoria histórica, premian a niñas, niños y adolescentes del Concurso Nacional de Dibujo “Margarita Maza” 2026",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "confirmado",
-   "tipo": "Registro / convocatoria",
-   "fecha": "12 dic 2026",
-   "dato": "Con los lápices y colores como herramientas para volver a contarla historia, niñas, niños y adolescentes de distintos rincones del país llenaron de vida y memoria el Bosque de Chapultepec durante la premiación del Concurso Nacional de Dibujo“Margarita Maza” 2026. Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-ninos-y-adolescentes-del-concurso-nacional-de-dibujo-margarita-maza-2026",
-   "url2": "",
-   "angulo": "Ángulo sugerido: cómo registrarse.",
-   "fuente": "Mujeres"
   },
   {
    "id": "entregan-sedatu-bienestar-y-conavi-304-apoyos-de-mejoramient",
@@ -140,36 +110,6 @@
    "fuente": "SEP"
   },
   {
-   "id": "en-el-segundo-piso-de-la-cuarta-transformacion-los-programas",
-   "agregado": "2026-12-18",
-   "titulo": "En el segundo piso de la Cuarta Transformación, los Programas de Bienestar se amplían y fortalecen",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "confirmado",
-   "tipo": "Entrega",
-   "fecha": "5 nov 2026",
-   "dato": "Los gobiernos de la Transformación dan resultados, un ejemplo de ello son los Programas de Bienestar que hoy se han ampliado y llegan a 42.8 millones de mexicanas y mexicanos, 10.7 millones más que el año pasado, en 2026, se invierte un billón de pesos, señaló la secretaria de Bienestar, Leticia Ramírez Amaya, al comparecer como… Montos que dice el comunicado: 6 mil 400 pesos, 527 mil millones de pesos, 3 mil 300 pesos, 36 mil millones de pesos.",
-   "url": "https://www.gob.mx/bienestar/prensa/en-el-segundo-piso-de-la-cuarta-transformacion-los-programas-de-bienestar-se-amplian-y-fortalecen-en-2026-se-invierten-mas-de-un-billon-de-pesos",
-   "url2": "",
-   "angulo": "Ángulo sugerido: monto.",
-   "fuente": "Bienestar"
-  },
-  {
-   "id": "gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embar",
-   "agregado": "2026-12-18",
-   "titulo": "Gobierno de México fortalece acciones para prevenir el embarazo infantil y proteger a niñas y adolescentes",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "confirmado",
-   "tipo": "Comunicado",
-   "fecha": "15 dic 2026",
-   "dato": "El Gobierno de México fortalecerá las acciones para prevenir el embarazo infantil y adolescente, combatir la violencia sexual y garantizar la protección de niñas y adolescentes en todo el país, conforme a los acuerdos adoptados por el Grupo Interinstitucional para la Prevención del Embarazo en Adolescentes (GIPEA). Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embarazo-infantil-y-proteger-a-ninas-y-adolescentes",
-   "url2": "",
-   "angulo": "Ángulo sugerido: quién califica.",
-   "fuente": "Mujeres"
-  },
-  {
    "id": "presenta-sedatu-avances-en-politica-de-vivienda-12-millones-",
    "agregado": "2026-12-18",
    "titulo": "Presenta Sedatu avances en política de vivienda, 12 millones de familias serán beneficiadas a través del Programa de Vivienda Bienestar",
@@ -183,6 +123,66 @@
    "url2": "",
    "angulo": "No publicar.",
    "fuente": "Sedatu"
+  },
+  {
+   "id": "establece-secretaria-del-trabajo-disposiciones-para-implemen",
+   "agregado": "2026-12-18",
+   "titulo": "Establece Secretaria del Trabajo disposiciones para implementar el Registro Electrónico de la Jornada Laboral",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "16 dic 2026",
+   "dato": "La Secretaría del Trabajo y Previsión Social (STPS) publicó en el Diario Oficial de la Federación (DOF) las Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral, instrumento que establece las condiciones para documentar de manera confiable el tiempo… De acuerdo con las disposiciones, los sistemas electrónicos deberán registrar la fecha y hora de inicio y conclusión de la jornada, las horas ordinarias y extraordinarias, así como las incidencias y, en su caso, los periodos de descanso. La información deberá permitir identificar tanto a la persona empleadora por nombre o razón… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/stps/prensa/establece-secretaria-del-trabajo-disposiciones-para-implementar-el-registro-electronico-de-la-jornada-laboral",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "STPS"
+  },
+  {
+   "id": "entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-",
+   "agregado": "2026-12-18",
+   "titulo": "Entre trazos, serigrafía y memoria histórica, premian a niñas, niños y adolescentes del Concurso Nacional de Dibujo “Margarita Maza” 2026",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "12 dic 2026",
+   "dato": "Con los lápices y colores como herramientas para volver a contarla historia, niñas, niños y adolescentes de distintos rincones del país llenaron de vida y memoria el Bosque de Chapultepec durante la premiación del Concurso Nacional de Dibujo“Margarita Maza” 2026. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-ninos-y-adolescentes-del-concurso-nacional-de-dibujo-margarita-maza-2026",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Mujeres"
+  },
+  {
+   "id": "en-el-segundo-piso-de-la-cuarta-transformacion-los-programas",
+   "agregado": "2026-12-18",
+   "titulo": "En el segundo piso de la Cuarta Transformación, los Programas de Bienestar se amplían y fortalecen",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "5 nov 2026",
+   "dato": "Los gobiernos de la Transformación dan resultados, un ejemplo de ello son los Programas de Bienestar que hoy se han ampliado y llegan a 42.8 millones de mexicanas y mexicanos, 10.7 millones más que el año pasado, en 2026, se invierte un billón de pesos, señaló la secretaria de Bienestar, Leticia Ramírez Amaya, al comparecer como… Montos que dice el comunicado: 6 mil 400 pesos, 527 mil millones de pesos, 3 mil 300 pesos, 36 mil millones de pesos.",
+   "url": "https://www.gob.mx/bienestar/prensa/en-el-segundo-piso-de-la-cuarta-transformacion-los-programas-de-bienestar-se-amplian-y-fortalecen-en-2026-se-invierten-mas-de-un-billon-de-pesos",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Bienestar"
+  },
+  {
+   "id": "gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embar",
+   "agregado": "2026-12-18",
+   "titulo": "Gobierno de México fortalece acciones para prevenir el embarazo infantil y proteger a niñas y adolescentes",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "15 dic 2026",
+   "dato": "El Gobierno de México fortalecerá las acciones para prevenir el embarazo infantil y adolescente, combatir la violencia sexual y garantizar la protección de niñas y adolescentes en todo el país, conforme a los acuerdos adoptados por el Grupo Interinstitucional para la Prevención del Embarazo en Adolescentes (GIPEA). Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embarazo-infantil-y-proteger-a-ninas-y-adolescentes",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Mujeres"
   },
   {
    "id": "mas-viviendas-bienestar-son-entregadas-en-nuevo-leon-sedatu-",
@@ -221,7 +221,7 @@
    "alcance": "Nacional",
    "lugar": "",
    "estado": "porconfirmar",
-   "tipo": "Tema oficial sin trámite o pago concreto",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
    "fecha": "17 dic 2026",
    "dato": "La legalidad, veracidad y la calidad de la información es estricta responsabilidad de la dependencia, entidad o empresa productiva del Estado que la proporcionó en virtud de sus atribuciones y/o facultades normativas. Monto no publicado en el comunicado.",
    "url": "https://www.gob.mx/presidencia/prensa/ejecutivo-federal-propone-declarar-2027-ano-de-gertrudis-bocanegra-heroina-de-patzcuaro",
@@ -236,7 +236,7 @@
    "alcance": "Nacional",
    "lugar": "",
    "estado": "porconfirmar",
-   "tipo": "Tema oficial sin trámite o pago concreto",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
    "fecha": "17 dic 2026",
    "dato": "En su participación número 104 del año en la sección “Mujeres en la Historia”, de la “Conferencia del Pueblo”, encabezada por la Presidenta Claudia Sheinbaum Pardo, la subsecretaria de Educación Básica de la Secretaría de Educación Pública (SEP), Noemí Juárez Pérez, recordó uno de los pasajes de la historia musical del país: los… Monto no publicado en el comunicado.",
    "url": "https://www.gob.mx/sep/prensa/boletin-432-sep-destaca-a-gloria-rios-como-pionera-del-rock-and-roll-en-espanol-en-mexico-en-participacion-104-de-mujeres-en-la-historia",
@@ -251,7 +251,7 @@
    "alcance": "Nacional",
    "lugar": "",
    "estado": "porconfirmar",
-   "tipo": "Tema oficial sin trámite o pago concreto",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
    "fecha": "15 dic 2026",
    "dato": "Durante el encuentro “Mujeres que gobiernan, municipios que transforman”, más de 150 presidentas municipales y alcaldesas de todo el país acordaron una agenda común para prevenir, atender y erradicar las violencias de género desde el ámbito local. Monto no publicado en el comunicado.",
    "url": "https://www.gob.mx/mujeres/prensa/mas-de-150-presidentas-municipales-firman-decalogo-por-una-vida-libre-de-violencias-impulsado-por-la-secretaria-de-las-mujeres",
@@ -266,7 +266,7 @@
    "alcance": "Nacional",
    "lugar": "Menciona: chiapas",
    "estado": "porconfirmar",
-   "tipo": "Tema oficial sin trámite o pago concreto",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
    "fecha": "14 dic 2026",
    "dato": "Con el propósito de acercar a las mujeres servicios especializados para la prevención y atención de la violencia de género, la Secretaría de las Mujeres, junto con autoridades federales, locales y activistas de la región de la Costa, inauguró un nuevo Centro de Justicia para las Mujeres en Tonalá, Chiapas. Montos que dice el comunicado: 212 mil 124 pesos.",
    "url": "https://www.gob.mx/mujeres/prensa/centro-de-justicia-para-las-mujeres-en-tonala-chiapas-ampliara-la-atencion-y-el-acceso-a-la-justicia-en-la-region-de-la-costa",
@@ -281,43 +281,13 @@
    "alcance": "Nacional",
    "lugar": "",
    "estado": "porconfirmar",
-   "tipo": "Tema oficial sin trámite o pago concreto",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
    "fecha": "12 dic 2026",
    "dato": "● Informó que las y los estudiantes del Estado de México y Guanajuato competirán este 12 y 13 de diciembre en el World Educational Robot Contest en el país asiático, tras obtener su pase en la final nacional del Torneo WER México 2026, frente a más de 75 equipos Monto no publicado en el comunicado.",
    "url": "https://www.gob.mx/sep/prensa/boletin-426-estudiantes-del-conalep-representan-a-mexico-en-mundial-de-robotica-educativa-en-shanghai-china-mario-delgado",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
    "fuente": "SEP"
-  },
-  {
-   "id": "en-todo-el-pais-se-realiza-del-3-al-27-de-noviembre-el-pago-",
-   "agregado": "2026-12-18",
-   "titulo": "En todo el país se realiza del 3 al 27 de noviembre el pago de los Programas de Bienestar correspondiente al bimestre noviembre-diciembre",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "descartado",
-   "tipo": "Comunicado viejo (3 nov 2026)",
-   "fecha": "3 nov 2026",
-   "dato": "Las fechas del título parecen de este mes, pero el comunicado es de 2026. No aplica ahora.",
-   "url": "https://www.gob.mx/bienestar/prensa/en-todo-el-pais-se-realiza-del-3-al-27-de-noviembre-el-pago-de-los-programas-de-bienestar-correspondiente-al-bimestre-noviembre-diciembre",
-   "url2": "",
-   "angulo": "No publicar.",
-   "fuente": "Bienestar"
-  },
-  {
-   "id": "del-3-al-27-de-noviembre-se-realiza-el-pago-de-los-programas",
-   "agregado": "2026-12-18",
-   "titulo": "Del 3 al 27 de noviembre se realiza el pago de los Programas de Bienestar correspondiente al bimestre noviembre-diciembre",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "descartado",
-   "tipo": "Comunicado viejo (26 oct 2026)",
-   "fecha": "26 oct 2026",
-   "dato": "Las fechas del título parecen de este mes, pero el comunicado es de 2026. No aplica ahora.",
-   "url": "https://www.gob.mx/bienestar/prensa/del-3-al-27-de-noviembre-se-realiza-el-pago-de-los-programas-de-bienestar-correspondiente-al-bimestre-noviembre-diciembre",
-   "url2": "",
-   "angulo": "No publicar.",
-   "fuente": "Bienestar"
   }
  ],
  "temas": {
@@ -578,17 +548,7 @@
    "n_items": 9
   },
   {
-   "n": "Presidencia",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "SEP",
    "ok": true,
    "n_items": 9
   },
@@ -598,7 +558,7 @@
    "n_items": 9
   },
   {
-   "n": "Mujeres",
+   "n": "Presidencia",
    "ok": true,
    "n_items": 9
   },
@@ -608,13 +568,23 @@
    "n_items": 9
   },
   {
+   "n": "SEP",
+   "ok": true,
+   "n_items": 9
+  },
+  {
    "n": "CONAVI",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Mujeres",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-18T01:19:44.162Z",
- "duracion_s": 2,
- "run": "50200138458",
+ "generado": "2026-12-18T01:21:38.254Z",
+ "duracion_s": 1,
+ "run": "50200413686",
  "quien": "prueba"
 }
