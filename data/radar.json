@@ -1,5 +1,5 @@
 {
- "corte": "jueves, 17 de diciembre de 2026, 7:53 p.m. CDMX",
+ "corte": "jueves, 17 de diciembre de 2026, 10:14 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -683,32 +683,12 @@
  },
  "fuentes": [
   {
-   "n": "Presidencia",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Becas Benito Juárez",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "Mujeres",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "SEP",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Sedatu",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "STPS",
+   "n": "Presidencia",
    "ok": true,
    "n_items": 9
   },
@@ -721,10 +701,30 @@
    "n": "Bienestar",
    "ok": true,
    "n_items": 9
+  },
+  {
+   "n": "Mujeres",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "STPS",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Sedatu",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "SEP",
+   "ok": true,
+   "n_items": 9
   }
  ],
- "generado": "2026-12-18T01:53:29.818Z",
- "duracion_s": 2,
- "run": "50204845851",
- "quien": "Elio"
+ "generado": "2026-12-18T04:14:48.609Z",
+ "duracion_s": 1,
+ "run": "50223163455",
+ "quien": "Katherine"
 }
