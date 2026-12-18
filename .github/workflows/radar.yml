@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: radar-buscar
+  group: radar-escritura
   cancel-in-progress: false
 jobs:
   buscar:

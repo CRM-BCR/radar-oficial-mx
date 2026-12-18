@@ -1,0 +1,43 @@
+name: Radar - Agregar usuario
+on:
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Nombre del nuevo usuario"
+        required: true
+      quien:
+        description: "Quién lo agrega"
+        required: false
+        default: ""
+permissions:
+  contents: write
+concurrency:
+  group: radar-escritura
+  cancel-in-progress: false
+jobs:
+  agregar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Agregar a la lista
+        env:
+          NOMBRE: ${{ inputs.nombre }}
+          QUIEN: ${{ inputs.quien }}
+        run: |
+          node -e '
+          const fs=require("fs");const f="data/usuarios.json";
+          const n=String(process.env.NOMBRE||"").trim().replace(/\s+/g," ");
+          if(String(process.env.QUIEN||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase()!=="elio"){console.error("Solo Elio agrega usuarios");process.exit(1)}
+          if(!/^[\p{L}][\p{L} .\x27-]{1,39}$/u.test(n)){console.error("Nombre no válido");process.exit(1)}
+          const xs=JSON.parse(fs.readFileSync(f,"utf8"));const k=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+          if(!xs.some(x=>k(x)===k(n)))xs.push(n);
+          fs.writeFileSync(f,JSON.stringify(xs)+"\n");console.log(xs);'
+      - name: Guardar
+        run: |
+          git config user.name "radar-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/usuarios.json
+          git commit -m "Radar: nuevo usuario ${{ inputs.nombre }}" || echo "Sin cambios"
+          git pull --rebase origin ${{ github.ref_name }} || true
+          git push
