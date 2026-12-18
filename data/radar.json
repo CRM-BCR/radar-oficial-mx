@@ -1,21 +1,24 @@
 {
- "corte": "jueves, 17 de diciembre de 2026, 7:40 p.m. CDMX",
+ "corte": "jueves, 17 de diciembre de 2026, 7:46 p.m. CDMX",
  "alerta": "",
  "top": [
   {
    "n": 1,
    "t": "Boletín 429. Inicia dispersión de la Beca Rita Cetina para 5.2 millones de estudiantes de secundaria: Mario Delgado",
-   "p": "Pago. Ángulo sugerido: fechas de pago."
+   "p": "Beca Rita Cetina. Ángulo: Qué día te toca cobrar según el calendario oficial.",
+   "ang": "pago"
   },
   {
    "n": 2,
    "t": "Calendario de pagos – bimestre noviembre - diciembre de las Becas “Benito Juárez”, “Jóvenes Escribiendo el Futuro” y “Gertrudis Bocanegra”",
-   "p": "Pago. Ángulo sugerido: fechas de pago."
+   "p": "Becas Benito Juárez. Ángulo: Cómo saber si ya te depositaron o en qué va tu trámite.",
+   "ang": "consulta"
   },
   {
    "n": 3,
-   "t": "Calendario de pagos – bimestre noviembre - diciembre de la Beca Universal “Rita Cetina” de Educación Básica",
-   "p": "Pago. Ángulo sugerido: fechas de pago."
+   "t": "En 2027, serán más de 63 mil mdp para la Pensión para Personas con Discapacidad y 900 mdp en becas de rehabilitación en Teletón",
+   "p": "Pensión Discapacidad. Ángulo: Qué se anunció y qué cambia. Es anuncio: no digas que ya hay registro.",
+   "ang": "novedad"
   }
  ],
  "items": [
@@ -32,7 +35,15 @@
    "url": "https://www.gob.mx/sep/prensa/boletin-429-inicia-dispersion-del-segundo-bimestre-de-la-beca-rita-cetina-para-5-2-millones-de-estudiantes-de-continuidad-de-nivel-secundaria-mario-delgado",
    "url2": "",
    "angulo": "Ángulo sugerido: fechas de pago.",
-   "fuente": "SEP"
+   "fuente": "SEP",
+   "programa": "Beca Rita Cetina",
+   "angs_disp": [
+    "pago",
+    "consulta",
+    "problemas",
+    "quien",
+    "monto"
+   ]
   },
   {
    "id": "calendario-de-pagos-bimestre-noviembre-diciembre-de-las-beca",
@@ -47,7 +58,15 @@
    "url": "https://www.gob.mx/becasbenitojuarez/articulos/calendario-de-pagos-bimestre-noviembre-diciembre-de-las-becas-benito-juarez-jovenes-escribiendo-el-futuro-y-gertrudis-bocanegra",
    "url2": "",
    "angulo": "Ángulo sugerido: fechas de pago.",
-   "fuente": "Becas Benito Juárez"
+   "fuente": "Becas Benito Juárez",
+   "programa": "Becas Benito Juárez",
+   "angs_disp": [
+    "pago",
+    "consulta",
+    "problemas",
+    "quien",
+    "novedad"
+   ]
   },
   {
    "id": "calendario-de-pagos-bimestre-noviembre-diciembre-de-la-beca-",
@@ -62,7 +81,15 @@
    "url": "https://www.gob.mx/becasbenitojuarez/articulos/calendario-de-pagos-bimestre-noviembre-diciembre-de-la-beca-universal-rita-cetina-de-educacion-basica",
    "url2": "",
    "angulo": "Ángulo sugerido: fechas de pago.",
-   "fuente": "Becas Benito Juárez"
+   "fuente": "Becas Benito Juárez",
+   "programa": "Beca Rita Cetina",
+   "angs_disp": [
+    "pago",
+    "consulta",
+    "problemas",
+    "quien",
+    "novedad"
+   ]
   },
   {
    "id": "en-2027-seran-mas-de-63-mil-mdp-para-la-pension-para-persona",
@@ -76,8 +103,15 @@
    "dato": "En el marco del Día Internacional de las Personas con Discapacidad, la Presidenta de México, Claudia Sheinbaum Pardo, informó que en 2027 se destinarán más de 63 mil millones de pesos (mdp) a la Pensión Universal para Personas con Discapacidad, así como 900 mdp en becas para que niñas, niños y jóvenes asistan a terapias de… Montos que dice el comunicado: 63 mil millones de pesos, 900 millones de pesos, 3 mil 300 pesos, 9 mil 582 pesos.",
    "url": "https://www.gob.mx/bienestar/prensa/en-2027-seran-mas-de-63-mil-mdp-para-la-pension-para-personas-con-discapacidad-y-900-mdp-en-becas-de-rehabilitacion-en-teleton",
    "url2": "",
-   "angulo": "Ángulo sugerido: monto, sin decir que ya hay registro.",
-   "fuente": "Bienestar"
+   "angulo": "Ángulo sugerido: qué cambia, sin decir que ya hay registro.",
+   "fuente": "Bienestar",
+   "programa": "Pensión Discapacidad",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "monto",
+    "consulta"
+   ]
   },
   {
    "id": "entregan-sedatu-bienestar-y-conavi-304-apoyos-de-mejoramient",
@@ -91,8 +125,16 @@
    "dato": "Estos apoyos se entregan a través de Tarjetas Bienestar para realizar mejoras en viviendas, en coordinación con la Secretaría de Bienestar Montos que dice el comunicado: 40 mil pesos.",
    "url": "https://www.gob.mx/sedatu/prensa/entregan-sedatu-bienestar-y-conavi-304-apoyos-de-mejoramiento-de-vivienda-en-atzacoaloya-guerrero",
    "url2": "",
-   "angulo": "Ángulo sugerido: monto.",
-   "fuente": "Sedatu"
+   "angulo": "Ángulo sugerido: quién califica.",
+   "fuente": "Sedatu",
+   "programa": "Mejoramiento de Vivienda",
+   "angs_disp": [
+    "quien",
+    "requisitos",
+    "novedad",
+    "consulta",
+    "monto"
+   ]
   },
   {
    "id": "boletin-430-entrega-sep-computadoras-a-estudiantes-de-la-sec",
@@ -106,8 +148,17 @@
    "dato": "El secretario de Educación Pública, Mario Delgado Carrillo, informó que, por instrucciones de la Presidenta Claudia Sheinbaum Pardo, entregó 20 computadoras a estudiantes de la Escuela Secundaria General Macedonio Alcalá, en Oaxaca, luego de un video difundido por redes sociales donde las niñas y los niños mostraban equipos… Montos que dice el comunicado: 600 mil pesos.",
    "url": "https://www.gob.mx/sep/prensa/boletin-430-entrega-sep-computadoras-a-estudiantes-de-la-secundaria-general-macedonio-alcala-de-oaxaca-mario-delgado",
    "url2": "",
-   "angulo": "Ángulo sugerido: cómo registrarse.",
-   "fuente": "SEP"
+   "angulo": "Ángulo sugerido: quién califica.",
+   "fuente": "SEP",
+   "programa": "Boletín 430. Entrega SEP computadoras a ",
+   "angs_disp": [
+    "quien",
+    "requisitos",
+    "novedad",
+    "consulta",
+    "registro",
+    "monto"
+   ]
   },
   {
    "id": "presenta-sedatu-avances-en-politica-de-vivienda-12-millones-",
@@ -122,7 +173,12 @@
    "url": "https://www.gob.mx/sedatu/prensa/presenta-sedatu-avances-en-politica-de-vivienda-12-millones-de-familias-seran-beneficiadas-a-traves-del-programa-de-vivienda-bienestar",
    "url2": "",
    "angulo": "No publicar.",
-   "fuente": "Sedatu"
+   "fuente": "Sedatu",
+   "programa": "Vivienda Bienestar",
+   "angs_disp": [
+    "novedad",
+    "quien"
+   ]
   },
   {
    "id": "establece-secretaria-del-trabajo-disposiciones-para-implemen",
@@ -137,7 +193,17 @@
    "url": "https://www.gob.mx/stps/prensa/establece-secretaria-del-trabajo-disposiciones-para-implementar-el-registro-electronico-de-la-jornada-laboral",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "STPS"
+   "fuente": "STPS",
+   "programa": "Establece Secretaria del Trabajo disposi",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "pago",
+    "registro",
+    "requisitos",
+    "problemas",
+    "consulta"
+   ]
   },
   {
    "id": "entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-",
@@ -152,7 +218,13 @@
    "url": "https://www.gob.mx/mujeres/prensa/entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-ninos-y-adolescentes-del-concurso-nacional-de-dibujo-margarita-maza-2026",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres"
+   "fuente": "Mujeres",
+   "programa": "Beca Rita Cetina",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "registro"
+   ]
   },
   {
    "id": "en-el-segundo-piso-de-la-cuarta-transformacion-los-programas",
@@ -167,7 +239,14 @@
    "url": "https://www.gob.mx/bienestar/prensa/en-el-segundo-piso-de-la-cuarta-transformacion-los-programas-de-bienestar-se-amplian-y-fortalecen-en-2026-se-invierten-mas-de-un-billon-de-pesos",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Bienestar"
+   "fuente": "Bienestar",
+   "programa": "Programas de Bienestar",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "monto",
+    "consulta"
+   ]
   },
   {
    "id": "gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embar",
@@ -182,7 +261,12 @@
    "url": "https://www.gob.mx/mujeres/prensa/gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embarazo-infantil-y-proteger-a-ninas-y-adolescentes",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres"
+   "fuente": "Mujeres",
+   "programa": "Becas Benito Juárez",
+   "angs_disp": [
+    "novedad",
+    "quien"
+   ]
   },
   {
    "id": "mas-viviendas-bienestar-son-entregadas-en-nuevo-leon-sedatu-",
@@ -197,7 +281,13 @@
    "url": "https://www.gob.mx/sedatu/prensa/mas-viviendas-bienestar-son-entregadas-en-nuevo-leon-sedatu-e-infonavit-benefician-a-253-familias-de-pesqueria",
    "url2": "",
    "angulo": "No publicar.",
-   "fuente": "Sedatu"
+   "fuente": "Sedatu",
+   "programa": "Vivienda Bienestar",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "monto"
+   ]
   },
   {
    "id": "celebra-sedatu-firma-de-convenio-para-que-infonavit-construy",
@@ -212,7 +302,13 @@
    "url": "https://www.gob.mx/sedatu/prensa/celebra-sedatu-firma-de-convenio-para-que-infonavit-construya-vivienda-para-conavi-y-fovissste",
    "url2": "",
    "angulo": "No publicar.",
-   "fuente": "Sedatu"
+   "fuente": "Sedatu",
+   "programa": "Vivienda Bienestar",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "monto"
+   ]
   },
   {
    "id": "ejecutivo-federal-propone-declarar-2027-ano-de-gertrudis-boc",
@@ -227,7 +323,12 @@
    "url": "https://www.gob.mx/presidencia/prensa/ejecutivo-federal-propone-declarar-2027-ano-de-gertrudis-bocanegra-heroina-de-patzcuaro",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Presidencia"
+   "fuente": "Presidencia",
+   "programa": "Becas Benito Juárez",
+   "angs_disp": [
+    "novedad",
+    "quien"
+   ]
   },
   {
    "id": "boletin-432-sep-destaca-a-gloria-rios-como-pionera-del-rock-",
@@ -242,7 +343,12 @@
    "url": "https://www.gob.mx/sep/prensa/boletin-432-sep-destaca-a-gloria-rios-como-pionera-del-rock-and-roll-en-espanol-en-mexico-en-participacion-104-de-mujeres-en-la-historia",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "SEP"
+   "fuente": "SEP",
+   "programa": "Boletín 432. SEP destaca a Gloria Ríos c",
+   "angs_disp": [
+    "novedad",
+    "quien"
+   ]
   },
   {
    "id": "mas-de-150-presidentas-municipales-firman-decalogo-por-una-v",
@@ -257,7 +363,12 @@
    "url": "https://www.gob.mx/mujeres/prensa/mas-de-150-presidentas-municipales-firman-decalogo-por-una-vida-libre-de-violencias-impulsado-por-la-secretaria-de-las-mujeres",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres"
+   "fuente": "Mujeres",
+   "programa": "Más de 150 presidentas municipales firma",
+   "angs_disp": [
+    "novedad",
+    "quien"
+   ]
   },
   {
    "id": "centro-de-justicia-para-las-mujeres-en-tonala-chiapas-amplia",
@@ -272,7 +383,14 @@
    "url": "https://www.gob.mx/mujeres/prensa/centro-de-justicia-para-las-mujeres-en-tonala-chiapas-ampliara-la-atencion-y-el-acceso-a-la-justicia-en-la-region-de-la-costa",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres"
+   "fuente": "Mujeres",
+   "programa": "Centro de Justicia para las Mujeres en T",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "monto",
+    "problemas"
+   ]
   },
   {
    "id": "boletin-426-estudiantes-del-conalep-representan-a-mexico-en-",
@@ -287,7 +405,13 @@
    "url": "https://www.gob.mx/sep/prensa/boletin-426-estudiantes-del-conalep-representan-a-mexico-en-mundial-de-robotica-educativa-en-shanghai-china-mario-delgado",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "SEP"
+   "fuente": "SEP",
+   "programa": "Boletín 426. Estudiantes del Conalep rep",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "problemas"
+   ]
   }
  ],
  "temas": {
@@ -301,6 +425,8 @@
    ],
    "angs": [
     "pago",
+    "consulta",
+    "problemas",
     "quien",
     "novedad"
    ]
@@ -314,8 +440,11 @@
     "apoyos"
    ],
    "angs": [
-    "monto",
-    "quien"
+    "quien",
+    "requisitos",
+    "novedad",
+    "consulta",
+    "monto"
    ]
   },
   "calendario-de-pagos-bimestre-noviembre-diciembre-de-la-beca-": {
@@ -328,6 +457,8 @@
    ],
    "angs": [
     "pago",
+    "consulta",
+    "problemas",
     "quien",
     "novedad"
    ]
@@ -342,9 +473,10 @@
    ],
    "angs": [
     "pago",
-    "monto",
+    "consulta",
+    "problemas",
     "quien",
-    "consulta"
+    "monto"
    ]
   },
   "presenta-sedatu-avances-en-politica-de-vivienda-12-millones-": {
@@ -356,8 +488,8 @@
     "beneficiadas"
    ],
    "angs": [
-    "quien",
-    "novedad"
+    "novedad",
+    "quien"
    ]
   },
   "en-2027-seran-mas-de-63-mil-mdp-para-la-pension-para-persona": {
@@ -369,9 +501,9 @@
     "rehabilitacion"
    ],
    "angs": [
-    "monto",
-    "quien",
     "novedad",
+    "quien",
+    "monto",
     "consulta"
    ]
   },
@@ -384,8 +516,9 @@
     "leon"
    ],
    "angs": [
-    "monto",
-    "novedad"
+    "novedad",
+    "quien",
+    "monto"
    ]
   },
   "boletin-430-entrega-sep-computadoras-a-estudiantes-de-la-sec": {
@@ -397,9 +530,12 @@
     "general"
    ],
    "angs": [
+    "quien",
+    "requisitos",
+    "novedad",
+    "consulta",
     "registro",
-    "monto",
-    "consulta"
+    "monto"
    ]
   },
   "entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-": {
@@ -411,9 +547,9 @@
     "premian"
    ],
    "angs": [
-    "registro",
+    "novedad",
     "quien",
-    "novedad"
+    "registro"
    ]
   },
   "celebra-sedatu-firma-de-convenio-para-que-infonavit-construy": {
@@ -425,9 +561,9 @@
     "construya"
    ],
    "angs": [
-    "monto",
+    "novedad",
     "quien",
-    "novedad"
+    "monto"
    ]
   },
   "en-el-segundo-piso-de-la-cuarta-transformacion-los-programas": {
@@ -439,8 +575,9 @@
     "programas"
    ],
    "angs": [
-    "monto",
+    "novedad",
     "quien",
+    "monto",
     "consulta"
    ]
   },
@@ -453,7 +590,8 @@
     "2027"
    ],
    "angs": [
-    "novedad"
+    "novedad",
+    "quien"
    ]
   },
   "boletin-432-sep-destaca-a-gloria-rios-como-pionera-del-rock-": {
@@ -465,8 +603,8 @@
     "rock"
    ],
    "angs": [
-    "quien",
-    "novedad"
+    "novedad",
+    "quien"
    ]
   },
   "establece-secretaria-del-trabajo-disposiciones-para-implemen": {
@@ -478,11 +616,12 @@
     "registro"
    ],
    "angs": [
+    "novedad",
+    "quien",
     "pago",
     "registro",
     "requisitos",
     "problemas",
-    "novedad",
     "consulta"
    ]
   },
@@ -495,6 +634,7 @@
     "infantil"
    ],
    "angs": [
+    "novedad",
     "quien"
    ]
   },
@@ -507,8 +647,8 @@
     "vida"
    ],
    "angs": [
-    "quien",
-    "novedad"
+    "novedad",
+    "quien"
    ]
   },
   "centro-de-justicia-para-las-mujeres-en-tonala-chiapas-amplia": {
@@ -520,10 +660,10 @@
     "chiapas"
    ],
    "angs": [
-    "monto",
+    "novedad",
     "quien",
-    "problemas",
-    "novedad"
+    "monto",
+    "problemas"
    ]
   },
   "boletin-426-estudiantes-del-conalep-representan-a-mexico-en-": {
@@ -535,15 +675,20 @@
     "robotica"
    ],
    "angs": [
+    "novedad",
     "quien",
-    "problemas",
-    "novedad"
+    "problemas"
    ]
   }
  },
  "fuentes": [
   {
-   "n": "CONAVI",
+   "n": "Presidencia",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Mujeres",
    "ok": true,
    "n_items": 9
   },
@@ -563,12 +708,12 @@
    "n_items": 9
   },
   {
-   "n": "Mujeres",
+   "n": "Sedatu",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "Presidencia",
+   "n": "CONAVI",
    "ok": true,
    "n_items": 9
   },
@@ -576,15 +721,10 @@
    "n": "STPS",
    "ok": true,
    "n_items": 9
-  },
-  {
-   "n": "Sedatu",
-   "ok": true,
-   "n_items": 9
   }
  ],
- "generado": "2026-12-18T01:40:28.974Z",
- "duracion_s": 2,
- "run": "50203075702",
- "quien": "Katherine"
+ "generado": "2026-12-18T01:46:04.931Z",
+ "duracion_s": 1,
+ "run": "50203851574",
+ "quien": "prueba"
 }
