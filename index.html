@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar oficial verificado</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0d1020,#eef0f8);--mut:light-dark(#4b5066,#a7acc2);--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#d6dcf5,#262e4d);--cob:#1240e0;--ok:light-dark(#0b6b3a,#5fd08f);--okb:light-dark(#dcf5e6,#11301f);--warn:light-dark(#8a5300,#f2b54a);--warnb:light-dark(#fff1d6,#33260c);--bad:light-dark(#a3122a,#ff8a99);--badb:light-dark(#ffe1e5,#3a1219)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--cob)}:root[data-theme=dark] a{color:#8fa8ff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) a{color:#8fa8ff}}
+header{background:var(--cob);color:#fff;padding:22px 16px 18px}
+.w{max-width:1240px;margin:0 auto;padding:0 16px}
+header .w{padding:0}
+h1{font:600 clamp(30px,5vw,46px)/1.05 "Space Grotesk",sans-serif;margin:0 0 8px}
+header p{margin:0;opacity:.92;font-size:15px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1px;background:rgba(255,255,255,.25);margin-top:18px;border:1px solid rgba(255,255,255,.25)}
+.figs button{background:var(--cob);color:#fff;padding:10px 12px;border-radius:0;text-align:left;font:inherit;min-height:64px;cursor:pointer}.figs button:hover{background:#0d33b8}.figs button[aria-pressed=true]{background:#fff;color:var(--cob)}
+.figs b{display:block;font:600 32px/1 "Space Grotesk",sans-serif}
+.figs span{font-size:13px;opacity:.9;display:block}
+.alert{background:var(--badb);color:var(--bad);border-bottom:1px solid var(--line);padding:12px 0;font-size:15px}
+.alert b{color:inherit}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:16px 0}
+.bar label{font-size:13px;color:var(--mut)}
+select,button{font:600 15px Inter,sans-serif;min-height:44px;border-radius:8px}
+select{padding:0 10px;background:var(--bg);color:var(--ink);border:1px solid var(--line);font-size:16px}
+button{padding:0 16px;border:0;background:var(--cob);color:#fff;cursor:pointer}
+button.alt{background:var(--zone);color:var(--ink);border:1px solid var(--line)}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ff8f3a;outline-offset:2px}
+.sp{flex:1}
+#msg{font-size:14px;color:var(--ok);min-height:20px}
+h2{font:600 24px/1.15 "Space Grotesk",sans-serif;margin:26px 0 12px}
+.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.top div{background:var(--zone);border:1px solid var(--line);border-radius:10px;padding:14px}
+.top b{font:600 30px/1 "Space Grotesk",sans-serif;color:var(--cob);display:block;margin-bottom:6px}
+:root[data-theme=dark] .top b{color:#8fa8ff}
+.top h3{margin:0 0 4px;font-size:16px}.top p{margin:0;font-size:15px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:10px;padding:14px;background:var(--bg);display:flex;flex-direction:column;gap:6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.t{font-size:13px;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--zone);color:var(--ink)}
+.t.confirmado{background:var(--okb);color:var(--ok)}
+.t.anunciado,.t.porconfirmar{background:var(--warnb);color:var(--warn)}
+.t.descartado{background:var(--badb);color:var(--bad)}
+.t.est{background:var(--ink);color:var(--bg)}
+.card h3{margin:2px 0 0;font:600 19px/1.2 "Space Grotesk",sans-serif}
+.card p{margin:0;font-size:15px}
+.k{color:var(--mut);font-size:13px}
+.url{font-size:13px;background:var(--zone);border-radius:6px;padding:6px 8px;overflow-wrap:anywhere}
+.ang{font-size:14px;border-top:1px dashed var(--line);padding-top:6px;color:var(--mut)}
+.meta{font-size:14px;background:var(--zone);border-radius:6px;padding:8px}
+.mbox p{margin:0 0 6px}.mbox h2{margin-top:6px}
+.up{position:relative;display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:8px;background:var(--cob);color:#fff!important;font:600 15px Inter,sans-serif!important;cursor:pointer}.up input{position:absolute;inset:0;opacity:0;cursor:pointer}.up:focus-within{outline:3px solid #ff8f3a}
+.fs{border:1px solid var(--line);border-radius:8px;padding:4px 10px 6px;margin:0;display:flex;flex-wrap:wrap;gap:2px 12px}.fs legend{font-size:13px;color:var(--mut);padding:0 4px}.fs label{display:inline-flex;align-items:center;gap:6px;min-height:40px;font-size:15px;cursor:pointer}.fs input{width:20px;height:20px;accent-color:var(--cob)}
+.sel{margin:0 0 6px;font-size:15px;background:var(--zone);border-radius:8px;padding:8px 12px}
+.mres{background:var(--okb);color:var(--ink);border:1px solid var(--ok);border-radius:8px;padding:10px 12px;font-size:14px;margin:0 0 10px}.mres ul{margin:4px 0;padding-left:18px}.mres small{display:block;color:var(--mut);margin-top:4px}.mres.err{background:var(--badb);border-color:var(--bad)}
+.t.upd{background:var(--cob);color:#fff}
+.q{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);flex:1 1 260px}
+.bst{background:var(--zone);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:15px;margin:0 0 10px}.bst.err{background:var(--badb);color:var(--bad)}.bst.ok{background:var(--okb)}.bst ul{margin:6px 0 0;padding-left:18px;font-size:14px}
+footer{margin:30px 0 0;padding:18px 0 30px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.empty{color:var(--mut)}
+.hd{display:flex;gap:12px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.who{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:14px}
+.who button{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35)}
+#bell{position:relative;font-size:20px;padding:0 14px;background:#fff;color:var(--cob)}
+#bell i{position:absolute;top:-6px;right:-6px;background:#e0123a;color:#fff;font:700 12px/20px Inter,sans-serif;min-width:20px;height:20px;border-radius:10px;padding:0 5px;font-style:normal}
+#bell i:empty{display:none}
+#panel{position:fixed;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--bg);color:var(--ink);border-left:1px solid var(--line);box-shadow:-8px 0 30px rgba(0,0,0,.18);z-index:20;display:flex;flex-direction:column}
+#panel[hidden],#login[hidden]{display:none}
+#panel .ph{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+#panel h2{margin:0;font-size:20px}
+#panel .pb{overflow:auto;padding:8px 16px 20px}
+.nt{display:block;width:100%;text-align:left;background:none;color:var(--ink);border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 0;font:400 15px/1.4 Inter,sans-serif;min-height:44px}
+.nt b{display:block;font-weight:600}.nt.un b::before{content:"● ";color:#e0123a}
+.nt small{color:var(--mut);font-size:13px}
+#panel h3{font:600 16px "Space Grotesk",sans-serif;margin:18px 0 6px}
+.hist{font-size:14px;color:var(--mut);margin:0;padding-left:18px}
+#login{position:fixed;inset:0;background:rgba(10,13,24,.72);z-index:30;display:grid;place-items:center;padding:16px}
+#login form{background:var(--bg);color:var(--ink);border-radius:12px;padding:22px;width:min(380px,100%);display:grid;gap:10px}
+#login h2{margin:0}#login input{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#login p{margin:0;font-size:14px;color:var(--mut)}
+.t.nuevo{background:#e0123a;color:#fff}
+.card.flash{outline:3px solid #ff8f3a}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="hd"><h1>Radar oficial verificado</h1>
+<div class="who"><span id="uname"></span><button id="chg" type="button">Cambiar usuario</button><button id="bell" type="button" aria-label="Notificaciones">🔔<i id="badge"></i></button></div></div>
+<p>Apoyos Hoy México · SubsidiosLatam · <span id="corte"></span></p>
+<div class="figs" id="figs"></div>
+</div></header>
+<div class="alert"><div class="w" id="alerta"></div></div>
+<aside id="panel" hidden aria-label="Notificaciones"><div class="ph"><h2>Notificaciones</h2><button class="alt" id="close" type="button">Cerrar</button></div>
+<div class="pb"><button class="alt" id="all" type="button">Marcar todas como leídas</button><div id="nlist"></div><h3 id="hh" tabindex="-1">Mi historial de visitas</h3><ol class="hist" id="hist"></ol></div></aside>
+<div id="login" hidden><form id="lf"><h2>¿Quién eres?</h2><p>Escribe tu usuario. No necesitas contraseña. Así cada persona ve sus propias notificaciones y su historial.</p><input id="lu" maxlength="40" autocomplete="username" required aria-describedby="lerr"><p id="lerr" role="alert" style="color:var(--bad)"></p><button type="submit">Entrar</button><p>Tu historial se guarda en este navegador. La sesión se cierra tras 3 minutos sin actividad.</p></form></div>
+<main class="w">
+<div class="bar"><input type="hidden" id="fa" value=""><input type="hidden" id="fe" value="">
+<button id="buscar" type="button">Buscar</button>
+<button id="agent" hidden>Descargar para mi agente</button>
+<label class="up">Subir informe<input type="file" id="mfile" accept=".csv,.xlsx,.xls"></label><button class="alt" id="mclear" type="button" hidden>Quitar informe</button>
+<button class="alt" id="hbtn" type="button">Historial</button>
+</div>
+<p id="mst" class="k"></p>
+<div id="bst" class="bst" hidden aria-live="polite"></div>
+<div id="msg" role="status"></div>
+<h2>Top 3 para video hoy</h2>
+<div class="top" id="top"></div>
+<h2>Hallazgos</h2>
+<div class="grid" id="grid"></div>
+<footer>Cada búsqueda lee los comunicados oficiales de gob.mx y abre cada uno antes de mostrarlo. Montos y fechas aparecen solo si la página oficial los dice textualmente. Medio informativo independiente, sin vínculo con dependencias de gobierno.</footer>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+<script>
+{
+const RADAR={corte:"cargando…",alerta:"",top:[],items:[]};
+const TEMAS={};
+const ANG={pago:{n:"Fechas de pago",k:["pago","deposit","cobr","calendario","dispers"]},registro:{n:"Cómo registrarse",k:["registr","inscrib","inscripcion","convocatoria","solicitud"]},requisitos:{n:"Requisitos y documentos",k:["requisito","document","curp","comprobante","credencial"]},monto:{n:"Monto",k:["$","pesos","monto","cuanto"]},quien:{n:"Quién califica",k:["quien","quienes","califica","aplica","edad","anos"]},problemas:{n:"Problemas y errores comunes",k:["error","no aparece","rechaz","satura","falla","no carga","problema"]},novedad:{n:"Qué cambia / novedades",k:["2027","nuevo","nueva","cambia","aumento","anuncia"]},consulta:{n:"Consulta de folio o estatus",k:["folio","consulta","estatus","resultado"]}};
+const EST={confirmado:"✅ Confirmado",anunciado:"🟡 Anunciado",porconfirmar:"⏳ Por confirmar",descartado:"⛔ Descartado"};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+function head(){$("corte").textContent="Corte: "+RADAR.corte;$("alerta").innerHTML=RADAR.alerta?"<b>⚠</b> "+esc(RADAR.alerta):"Sin alertas en este corte.";$("top").innerHTML=RADAR.top.map(x=>`<div><b>${esc(x.n)}</b><h3>${esc(x.t)}</h3><p>${esc(x.p)}</p></div>`).join("")}
+const cnt=k=>RADAR.items.filter(i=>i.estado===k).length;
+function figs(){const cur=$("fe").value;$("figs").innerHTML=[["",RADAR.items.length,"todos"],["confirmado",cnt("confirmado"),"confirmados"],["anunciado",cnt("anunciado"),"anunciados"],["porconfirmar",cnt("porconfirmar"),"por confirmar"],["descartado",cnt("descartado"),"descartados"]].map(([e,n,l])=>`<button type="button" data-e="${e}" aria-pressed="${cur===e}"><b>${n}</b><span>${l}</span></button>`).join("")}
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const SAVED=LS.get("radar_busqueda",null);
+function applyRadar(r){RADAR.corte=r.corte;RADAR.alerta=r.alerta;RADAR.top=r.top;RADAR.items=r.items;(r.temas?Object.entries(r.temas):[]).forEach(([k,v])=>{TEMAS[k]=v})}
+if(SAVED&&SAVED.items&&SAVED.items.length)applyRadar(SAVED);
+head();figs();
+const link=u=>u&&u.startsWith("https://")?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`:"";
+let user="";
+const key=()=>"radar_u_"+user.toLowerCase();
+const udata=()=>LS.get(key(),{leidas:[],visitas:[]});
+const rk=i=>i.id+"@"+i.agregado;
+const unread=i=>user&&i.estado!=="descartado"?!udata().leidas.includes(rk(i)):false;
+const notifs=()=>RADAR.items.filter(i=>i.estado!=="descartado").slice().sort((a,b)=>b.agregado.localeCompare(a.agregado));
+function markRead(ids){const d=udata();ids.map(x=>RADAR.items.find(i=>i.id===x)).filter(Boolean).map(rk).forEach(x=>{if(!d.leidas.includes(x))d.leidas.push(x)});d.leidas=d.leidas.slice(-500);LS.set(key(),d);refresh()}
+function refresh(){
+ $("uname").textContent=user?"Usuario: "+user:"";
+ const n=notifs().filter(unread).length;$("badge").textContent=n?String(n):"";
+ $("bell").setAttribute("aria-label",n?`Notificaciones, ${n} sin leer`:"Notificaciones");
+ $("nlist").innerHTML=notifs().map(i=>`<button type="button" class="nt ${unread(i)?"un":""}" data-id="${esc(i.id)}"><b>${esc(i.titulo)}</b><small>${EST[i.estado]} · ${esc(i.alcance)}${i.lugar?" · "+esc(i.lugar):""} · agregado ${esc(i.agregado)}</small></button>`).join("");
+ const v=udata().visitas.slice(-10).reverse();
+ $("hist").innerHTML=v.length?v.map(x=>`<li>${esc(x.fecha)}: ${x.nuevos} sin leer al entrar</li>`).join(""):"<li>Aún no hay visitas.</li>";
+ draw();
+}
+function login(name){
+ user=name.trim();$("login").hidden=true;$("lerr").textContent="";touch();
+ const d=udata(),now=new Date();d.visitas.push({fecha:now.toLocaleString("es-MX",{dateStyle:"medium",timeStyle:"short"}),nuevos:notifs().filter(i=>!d.leidas.includes(rk(i))).length});d.visitas=d.visitas.slice(-30);LS.set(key(),d);refresh();
+}
+const nz=x=>String(x??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+let META=LS.get("radar_meta",null);
+function parseCSV(t){t=t.replace(/^\ufeff/,"");const h0=t.split("\n")[0],c=ch=>(h0.split(ch).length-1);const d=c("\t")>c(",")&&c("\t")>c(";")?"\t":c(";")>c(",")?";":",";const rows=[];let r=[],f="",q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}else if(c==='"')q=true;else if(c===d){r.push(f);f=""}else if(c==="\n"){r.push(f.replace(/\r$/,""));rows.push(r);r=[];f=""}else f+=c}if(f||r.length){r.push(f);rows.push(r)}return rows.filter(x=>x.some(v=>v.trim()))}
+function pickCol(h,opts){const H=h.map(nz);for(const o of opts){const i=H.findIndex(x=>x.includes(o));if(i>-1)return i}return -1}
+function toDate(v){if(v==null||v==="")return null;if(typeof v==="number")return new Date(Math.round((v-25569)*864e5));const m=String(v).match(/(\d{1,4})[\/\-](\d{1,2})[\/\-](\d{1,4})(?:[ T](\d{1,2}):(\d{2}))?/);if(m){let a=+m[1],b=+m[2],c=+m[3];let y,mo,da;if(a>999){y=a;mo=b;da=c}else{y=c<100?2000+c:c;if(a>12){da=a;mo=b}else{mo=a;da=b}}return new Date(y,mo-1,da,+(m[4]||0),+(m[5]||0))}const d=new Date(v);return isNaN(d)?null:d}
+function buildMeta(rows,name){
+ const hi=rows.findIndex(r=>pickCol(r,["descripcion","description","titulo","title","mensaje","message"])>-1);if(hi<0)throw new Error("cols");
+ const h=rows[hi],ct=pickCol(h,["descripcion","description","mensaje","message"]),ct2=pickCol(h,["titulo","title"]),cd=pickCol(h,["hora de publicacion","publish time","fecha de publicacion","fecha","date"]),cr=pickCol(h,["alcance","reach"]),cl=pickCol(h,["enlace permanente","permalink","enlace","link"]);
+ const posts=rows.slice(hi+1).map(r=>({texto:[r[ct2],r[ct]].filter(Boolean).join(" ").slice(0,600),fecha:cd>-1?r[cd]:"",alcance:cr>-1?r[cr]:"",enlace:cl>-1?r[cl]:""})).filter(p=>p.texto.trim());
+ return {archivo:name,cargado:new Date().toLocaleString("es-MX",{dateStyle:"medium",timeStyle:"short"}),posts};
+}
+function metaFor(i){
+ const T=TEMAS[i.id];if(!META||!T)return null;
+ const ds=META.posts.map(p=>toDate(p.fecha)).filter(Boolean);const max=ds.length?Math.max(...ds.map(d=>+d)):null;
+ const need=Math.min(2,T.claves.length);const hits=need?META.posts.filter(p=>{const t=nz(p.texto);return T.claves.filter(k=>t.includes(k)).length>=need}):[];
+ const sem=max?hits.filter(p=>{const d=toDate(p.fecha);return d&&max-d<=7*864e5}).length:null;
+ const usados={};hits.forEach(p=>{const t=nz(p.texto);Object.entries(ANG).forEach(([id,a])=>{if(a.k.some(k=>t.includes(k)))usados[id]=(usados[id]||0)+1})});
+ const libres=T.angs.filter(a=>!usados[a]);
+ return {total:hits.length,sem,usados,libres,fatiga:(sem??hits.length)>=3};
+}
+function metaHTML(m){if(!m)return"";
+ const u=Object.entries(m.usados).map(([k,n])=>`${esc(ANG[k].n)} ×${n}`).join(", ")||"ninguno detectado";
+ const l=m.libres.map(k=>esc(ANG[k].n)).join(", ")||"ya usaste los ángulos sugeridos; busca un dato nuevo";
+ return `<div class="meta"><b>En tu página:</b> ${m.total?`${m.total} ${m.total===1?"publicación":"publicaciones"} en el informe${m.sem!=null?`, ${m.sem} en los últimos 7 días`:""}`:"aún no lo has publicado"}${m.fatiga?' <span class="t anunciado">Posible fatiga</span>':""}<br><b>Ángulos usados:</b> ${u}<br><b>Ángulos sin usar:</b> ${l}</div>`}
+function metaTxt(i){const m=metaFor(i);if(!m)return"";return `En tu página: ${m.total} ${m.total===1?"publicación":"publicaciones"} en el informe${m.sem!=null?`, ${m.sem} en 7 días`:""}${m.fatiga?" (posible fatiga)":""}\nÁngulos usados: ${Object.entries(m.usados).map(([k,n])=>ANG[k].n+" x"+n).join(", ")||"ninguno detectado"}\nÁngulos sin usar: ${m.libres.map(k=>ANG[k].n).join(", ")||"ninguno"}\n`}
+function metaStatus(){
+ if(!META){$("mst").innerHTML="";$("mst").className="k";$("mclear").hidden=true;return}
+ const per=RADAR.items.map(i=>({i,m:metaFor(i)})).filter(x=>x.m&&x.m.total);
+ const match=new Set();META.posts.forEach((p,k)=>Object.values(TEMAS).forEach(T=>{if(T.claves.some(c=>nz(p.texto).includes(c)))match.add(k)}));
+ const ds=META.posts.map(p=>toDate(p.fecha)).filter(Boolean).map(Number);const f=x=>new Date(x).toLocaleDateString("es-MX",{day:"numeric",month:"short",year:"numeric"});
+ const otros=META.posts.filter((p,k)=>!match.has(k)).slice(0,5).map(p=>`<li>${esc(p.texto.slice(0,90))}</li>`).join("");
+ $("mst").className="mres";
+ $("mst").innerHTML=`<b>✔ Informe de Meta leído:</b> ${esc(META.archivo)} · ${META.posts.length} publicaciones${ds.length?` del ${f(Math.min(...ds))} al ${f(Math.max(...ds))}`:""} · cargado ${esc(META.cargado)}<br>
+<b>${per.length} tarjetas actualizadas</b>${per.length?": "+per.map(x=>`${esc(x.i.titulo.slice(0,45))}… (${x.m.total})`).join(" · "):""}. Las tarjetas actualizadas tienen la etiqueta azul "Actualizado con Meta".<br>
+${META.posts.length-match.size} publicaciones no coinciden con ningún tema de hoy${otros?`, por ejemplo:<ul>${otros}</ul>`:"."}
+<small>Subir el informe no busca programas nuevos: compara lo que ya publicaste con los hallazgos del Radar.</small>`;
+ $("mclear").hidden=false;
+}
+function draw(){
+ const fa=$("fa").value,fe=$("fe").value,A=fa?[fa]:["Nacional","Estatal"],E=fe?[fe]:["confirmado","anunciado","porconfirmar","descartado"];
+ figs();
+ const name={confirmado:"Confirmado",anunciado:"Anunciado",porconfirmar:"Por confirmar",descartado:"Descartado"};
+ const list=RADAR.items.filter(i=>A.includes(i.alcance)&&E.includes(i.estado));
+ $("grid").innerHTML=list.length?list.map(i=>`<article class="card" id="c-${i.id}">
+<div class="tags">${unread(i)?'<span class="t nuevo">Nuevo</span>':''}${(metaFor(i)||{}).total?'<span class="t upd">Actualizado con Meta</span>':''}<span class="t ${i.estado}">${EST[i.estado]}</span><span class="t ${i.alcance==="Estatal"?"est":""}">${esc(i.alcance)}${i.lugar?" · "+esc(i.lugar):""}</span><span class="t">${esc(i.tipo)}</span></div>
+<h3>${esc(i.titulo)}</h3>
+<p class="k">Fecha de la fuente: ${esc(i.fecha)}</p>
+<p>${esc(i.dato)}</p>
+${i.url?`<div class="url"><b>URL oficial:</b> ${link(i.url)}${i.url2?`<br><b>Sitio del trámite:</b> ${link(i.url2)}`:""}</div>`:""}
+${i.angulo?`<p class="ang"><b>Ángulo:</b> ${esc(i.angulo)}</p>`:""}
+${metaHTML(metaFor(i))}
+</article>`).join(""):`<p class="empty">No hay hallazgos con ese filtro.</p>`;
+}
+$("fa").addEventListener("change",draw);$("fe").addEventListener("change",draw);
+$("figs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("fe").value=b.dataset.e;draw();$("grid").scrollIntoView({behavior:"smooth",block:"start"})});
+const USERS=["Elio","Katherine","Ronny","Neidy"];
+const norm=x=>x.normalize("NFD").replace(/[\u0300-\u036f]/g,"").trim().toLowerCase();
+$("lf").addEventListener("submit",e=>{e.preventDefault();const u=USERS.find(x=>norm(x)===norm($("lu").value));if(u){$("lerr").textContent="";login(u)}else{$("lerr").textContent="Ese usuario no existe. Revisa cómo lo escribiste."}});
+$("chg").addEventListener("click",()=>logout());
+$("bell").addEventListener("click",()=>{$("panel").hidden=false;$("close").focus()});
+$("hbtn").addEventListener("click",()=>{$("panel").hidden=false;$("hh").scrollIntoView({block:"start"});$("hh").focus()});
+$("close").addEventListener("click",()=>{$("panel").hidden=true;$("bell").focus()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("panel").hidden){$("panel").hidden=true}});
+$("all").addEventListener("click",()=>markRead(notifs().map(i=>i.id)));
+$("nlist").addEventListener("click",e=>{const b=e.target.closest(".nt");if(!b)return;const id=b.dataset.id;$("fa").value="";$("fe").value="";markRead([id]);$("panel").hidden=true;const c=document.getElementById("c-"+id);if(c){c.scrollIntoView({behavior:"smooth",block:"center"});c.classList.add("flash");setTimeout(()=>c.classList.remove("flash"),2000)}});
+function logout(msg){user="";$("panel").hidden=true;$("lu").value="";$("lerr").textContent=msg||"";refresh();$("login").hidden=false;$("lu").focus()}
+const IDLE=3*60*1000;let timer=null;
+function touch(){clearTimeout(timer);if(user)timer=setTimeout(()=>logout("Tu sesión venció por 3 minutos sin actividad. Escribe tu usuario otra vez."),IDLE)}
+["pointerdown","keydown","scroll","wheel","touchstart"].forEach(ev=>window.addEventListener(ev,()=>{if(user)touch()},{passive:true}));
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&user&&Date.now()-last>IDLE)logout("Tu sesión venció por 3 minutos sin actividad. Escribe tu usuario otra vez.")});
+let last=Date.now();["pointerdown","keydown","scroll","wheel","touchstart"].forEach(ev=>window.addEventListener(ev,()=>{last=Date.now()},{passive:true}));
+try{localStorage.removeItem("radar_usuario")}catch(e){}
+logout();
+function texto(){
+ let s=`RADAR OFICIAL VERIFICADO — Apoyos Hoy México\n${RADAR.corte}\nNota: no se oculta ningún hallazgo; los datos de "En tu página" vienen del informe de Meta${META?" ("+META.archivo+")":" (no cargado)"}.\n\n⚠ ${RADAR.alerta}\n\nTOP 3 PARA VIDEO\n`;
+ RADAR.top.forEach(x=>s+=`${x.n}. ${x.t} — ${x.p}\n`);
+ s+="\nHALLAZGOS\n";
+ RADAR.items.forEach((i,k)=>{s+=`\n${k+1}. ${i.titulo}\nEstado: ${EST[i.estado].slice(2).trim()} | Alcance: ${i.alcance}${i.lugar?" ("+i.lugar+")":""} | Tipo: ${i.tipo} | Fecha fuente: ${i.fecha}\n${i.dato}\n`;if(i.url)s+=`URL oficial: ${i.url}\n`;if(i.url2)s+=`Sitio del trámite: ${i.url2}\n`;if(i.angulo)s+=`Ángulo: ${i.angulo}\n`;s+=metaTxt(i)});
+ return s;
+}
+const stamp=()=>{const n=new Date(),p=x=>String(x).padStart(2,"0");return `${n.getFullYear()}-${p(n.getMonth()+1)}-${p(n.getDate())}`};
+const say=t=>{$("msg").textContent=t;setTimeout(()=>$("msg").textContent="",4000)};
+const saveFile=async(name,data)=>{const bl=data instanceof Blob?data:new Blob([data],{type:"text/plain;charset=utf-8"});const u=URL.createObjectURL(bl);const x=document.createElement("a");x.href=u;x.download=name;document.body.append(x);x.click();x.remove();setTimeout(()=>URL.revokeObjectURL(u),2000)};
+const showDl=()=>{$("agent").hidden=false};
+showDl();
+$("agent").addEventListener("click",async()=>{
+ const data={radar:{corte:RADAR.corte,alerta:RADAR.alerta,top:RADAR.top},informe_meta:META?{archivo:META.archivo,cargado:META.cargado,publicaciones:META.posts.length}:null,hallazgos:RADAR.items.map(i=>{const m=metaFor(i);return {...i,estado:EST[i.estado].slice(2).trim(),en_tu_pagina:m?{publicaciones:m.total,ultimos_7_dias:m.sem,posible_fatiga:m.fatiga,angulos_usados:Object.fromEntries(Object.entries(m.usados).map(([k,n])=>[ANG[k].n,n])),angulos_sin_usar:m.libres.map(k=>ANG[k].n)}:null}})};
+ const md=texto()+"\n\n---\nDATOS EN JSON (para el agente)\n```json\n"+JSON.stringify(data,null,2)+"\n```\n";
+ try{await saveFile(`Radar_para_agente_${stamp()}.md`,md);say("Archivo para tu agente listo.")}catch(e){say(e&&e.code==="declined"?"Descarga cancelada.":"No se pudo descargar aquí. Usa Copiar reporte.")}
+});
+$("mfile").addEventListener("change",async e=>{
+ const f=e.target.files[0];if(!f)return;$("mst").className="mres";$("mst").textContent="Leyendo "+f.name+"…";
+ try{let rows;if(/\.xlsx?$/i.test(f.name)){if(!window.XLSX)throw new Error("Falta el lector de Excel (revisa tu conexión a internet).");const wb=XLSX.read(await f.arrayBuffer(),{type:"array",cellDates:false});rows=XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]],{header:1,raw:true,defval:""})}
+  else{const buf=new Uint8Array(await f.arrayBuffer());const enc=buf[0]===0xFF&&buf[1]===0xFE?"utf-16le":buf[0]===0xFE&&buf[1]===0xFF?"utf-16be":"utf-8";rows=parseCSV(new TextDecoder(enc).decode(buf))}
+  let m;try{m=buildMeta(rows,f.name)}catch(x){const hd=(rows.find(r=>r.filter(v=>String(v).trim()).length>2)||[]).slice(0,12).join(" | ");throw new Error("No encontré una columna de Descripción o Título. Columnas que vi: "+(hd||"ninguna")+". ¿Es el informe de publicaciones de Meta Business Suite?")}
+  if(!m.posts.length)throw new Error("El archivo no tiene publicaciones con texto.");
+  META=m;LS.set("radar_meta",META);metaStatus();draw();$("mst").scrollIntoView({behavior:"smooth",block:"center"});say("Informe de Meta cargado.")}
+ catch(err){$("mst").className="mres err";$("mst").textContent="No pude usar ese archivo. "+(err&&err.message||"")}
+ e.target.value="";
+});
+$("mclear").addEventListener("click",()=>{META=null;try{localStorage.removeItem("radar_meta")}catch(e){}metaStatus();draw()});
+// ---- Búsqueda: GitHub Actions lee las fuentes oficiales y guarda data/radar.json ----
+const GH=(()=>{const h=location.hostname,p=location.pathname.split("/").filter(Boolean);const gh=/\.github\.io$/.test(h);return{owner:gh?h.split(".")[0]:"CRM-BCR",repo:gh&&p[0]?p[0]:"radar-oficial-mx",wf:"radar.yml",ref:"main"}})();
+const API=`https://api.github.com/repos/${GH.owner}/${GH.repo}`;
+const llave=()=>LS.get("radar_llave","");
+const ghh=(extra)=>Object.assign({Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"},llave()?{Authorization:"Bearer "+llave()}:{},extra||{});
+function bst(cls,html){$("bst").hidden=false;$("bst").className="bst "+cls;$("bst").innerHTML=html}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let buscando=false;
+function topConMeta(){
+ const cand=RADAR.items.filter(i=>i.estado==="confirmado"||i.estado==="anunciado");
+ if(!META||!cand.length)return;
+ const ord=cand.map((i,k)=>({i,k,m:metaFor(i)})).sort((a,b)=>((a.m&&a.m.fatiga)?1:0)-((b.m&&b.m.fatiga)?1:0)||a.k-b.k).slice(0,3);
+ RADAR.top=ord.map((x,n)=>({n:n+1,t:x.i.titulo,p:`${x.i.tipo}. `+(x.m&&x.m.total?(x.m.libres.length?`Ángulo que no has usado: ${ANG[x.m.libres[0]].n}.`:`Ya lo publicaste ${x.m.total} veces; cambia el enfoque.`)+(x.m.fatiga?" Posible fatiga.":""):x.i.angulo)}));
+}
+function cargar(d,avisar){
+ if(!d||!Array.isArray(d.items))return false;
+ const antes=new Set(RADAR.items.map(i=>i.id+"@"+i.agregado));
+ applyRadar(d);RADAR.generado=d.generado;RADAR.fuentes=d.fuentes||[];topConMeta();
+ LS.set("radar_busqueda",d);head();refresh();metaStatus();
+ if(avisar){
+  const nuevos=d.items.filter(i=>!antes.has(i.id+"@"+i.agregado)).length;
+  const okF=(d.fuentes||[]).filter(f=>f.ok).length;
+  bst("ok",`<b>✔ Búsqueda lista.</b> ${d.items.length} hallazgos, ${nuevos} nuevos (aparecen en la campana). Se leyeron ${okF} de ${(d.fuentes||[]).length} fuentes oficiales.${META?" Tu informe de Meta se usó para ordenar el top y marcar ángulos.":""}`);
+ }else if(!d.items.length){bst("","Todavía no hay resultados. Toca <b>Buscar</b>.")}
+ return true;
+}
+async function leerResultado(){
+ // Con llave: la API da el archivo recién guardado. Sin llave: el publicado en la página.
+ if(llave()){try{const r=await fetch(`${API}/contents/data/radar.json?ref=${GH.ref}&t=${Date.now()}`,{headers:ghh({Accept:"application/vnd.github.raw+json"}),cache:"no-store"});if(r.ok)return await r.json()}catch(e){}}
+ try{const r=await fetch(`data/radar.json?t=${Date.now()}`,{cache:"no-store"});if(r.ok)return await r.json()}catch(e){}
+ return null;
+}
+function pedirLlave(msg){
+ bst("err",`${msg?esc(msg)+"<br>":""}<b>Este navegador necesita la llave del Radar</b> (se pide una sola vez).<br><input id="llv" type="password" autocomplete="off" placeholder="Pega aquí la llave" style="font:15px Inter,sans-serif;min-height:40px;width:min(420px,100%);margin:8px 8px 0 0;padding:0 10px;border:1px solid var(--line);border-radius:8px"><button id="llvok" type="button">Guardar y buscar</button>`);
+ $("llvok").onclick=()=>{const v=$("llv").value.trim();if(!v)return;LS.set("radar_llave",v);$("buscar").click()};
+ $("llv").focus();
+}
+$("buscar").addEventListener("click",async()=>{
+ if(buscando)return;
+ if(!llave()){pedirLlave();return}
+ buscando=true;$("buscar").disabled=true;
+ const t0=Date.now();
+ const reloj=setInterval(()=>{const s=Math.round((Date.now()-t0)/1000);$("bt")&&($("bt").textContent=s+" s")},1000);
+ try{
+  bst("","Buscando en las fuentes oficiales… <span id=\"bt\">0 s</span><br><small>Suele tardar entre 1 y 2 minutos. Puedes seguir usando la página.</small>");
+  const r=await fetch(`${API}/actions/workflows/${GH.wf}/dispatches`,{method:"POST",headers:ghh({"Content-Type":"application/json"}),body:JSON.stringify({ref:GH.ref,inputs:{quien:user||""}})});
+  if(r.status===401||r.status===403||r.status===404){LS.set("radar_llave","");pedirLlave("La llave no sirve o venció.");return}
+  if(!r.ok)throw new Error("No se pudo iniciar la búsqueda (código "+r.status+").");
+  let run=null;
+  while(Date.now()-t0<9*60e3){
+   await sleep(5000);
+   const q=await fetch(`${API}/actions/workflows/${GH.wf}/runs?event=workflow_dispatch&per_page=10&t=${Date.now()}`,{headers:ghh(),cache:"no-store"});
+   if(!q.ok)continue;
+   const js=await q.json();
+   const mine=(js.workflow_runs||[]).filter(w=>Date.parse(w.created_at)>=t0-15000).sort((a,b)=>Date.parse(a.created_at)-Date.parse(b.created_at));
+   run=mine[0]||run;
+   if(run&&mine[0]&&mine[0].status==="completed"){run=mine[0];break}
+  }
+  if(!run||run.status!=="completed")throw new Error("La búsqueda está tardando más de lo normal. Vuelve a abrir la página en unos minutos.");
+  if(run.conclusion!=="success")throw new Error("La búsqueda no pudo leer las fuentes esta vez. Intenta de nuevo en unos minutos.");
+  await sleep(1500);
+  const d=await leerResultado();
+  if(!cargar(d,true))throw new Error("No se pudieron leer los resultados. Recarga la página.");
+ }catch(e){bst("err",esc(e.message||"No se pudo completar la búsqueda."))}
+ finally{clearInterval(reloj);buscando=false;$("buscar").disabled=false}
+});
+(async()=>{const d=await leerResultado();if(d&&(!SAVED||!SAVED.generado||(d.generado||"")>=(SAVED.generado||"")))cargar(d,false);else if(!RADAR.items.length)bst("","Todavía no hay resultados. Toca <b>Buscar</b>.")})();
+
+metaStatus();draw();
+}
+</script>
+</body>
+</html>
