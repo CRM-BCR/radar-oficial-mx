@@ -249,11 +249,11 @@ $("mfile").addEventListener("change",async e=>{
   else{const buf=new Uint8Array(await f.arrayBuffer());const enc=buf[0]===0xFF&&buf[1]===0xFE?"utf-16le":buf[0]===0xFE&&buf[1]===0xFF?"utf-16be":"utf-8";rows=parseCSV(new TextDecoder(enc).decode(buf))}
   let m;try{m=buildMeta(rows,f.name)}catch(x){const hd=(rows.find(r=>r.filter(v=>String(v).trim()).length>2)||[]).slice(0,12).join(" | ");throw new Error("No encontré una columna de Descripción o Título. Columnas que vi: "+(hd||"ninguna")+". ¿Es el informe de publicaciones de Meta Business Suite?")}
   if(!m.posts.length)throw new Error("El archivo no tiene publicaciones con texto.");
-  META=m;LS.set("radar_meta",META);metaStatus();draw();$("mst").scrollIntoView({behavior:"smooth",block:"center"});say("Informe de Meta cargado.")}
+  META=m;LS.set("radar_meta",META);topConMeta();head();metaStatus();draw();$("mst").scrollIntoView({behavior:"smooth",block:"center"});say("Informe de Meta cargado.")}
  catch(err){$("mst").className="mres err";$("mst").textContent="No pude usar ese archivo. "+(err&&err.message||"")}
  e.target.value="";
 });
-$("mclear").addEventListener("click",()=>{META=null;try{localStorage.removeItem("radar_meta")}catch(e){}metaStatus();draw()});
+$("mclear").addEventListener("click",()=>{META=null;try{localStorage.removeItem("radar_meta")}catch(e){}topConMeta();head();metaStatus();draw()});
 // ---- Búsqueda: GitHub Actions lee las fuentes oficiales y guarda data/radar.json ----
 const GH=(()=>{const h=location.hostname,p=location.pathname.split("/").filter(Boolean);const gh=/\.github\.io$/.test(h);return{owner:gh?h.split(".")[0]:"CRM-BCR",repo:gh&&p[0]?p[0]:"radar-oficial-mx",wf:"radar.yml",ref:"main"}})();
 const API=`https://api.github.com/repos/${GH.owner}/${GH.repo}`;
@@ -262,12 +262,26 @@ const ghh=(extra)=>Object.assign({Accept:"application/vnd.github+json","X-GitHub
 function bst(cls,html){$("bst").hidden=false;$("bst").className="bst "+cls;$("bst").innerHTML=html}
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 let buscando=false;
+const FRASE={pago:"Qué día te toca cobrar según el calendario oficial",consulta:"Cómo saber si ya te depositaron o en qué va tu trámite",problemas:"Qué hacer si no te llegó o hay un error",quien:"Quién recibe este apoyo",monto:"Cuánto reciben, con el monto oficial",registro:"Cómo y dónde registrarse",requisitos:"Qué documentos necesitas",novedad:"Qué se anunció y qué cambia"};
+// Top 3: programas distintos, un ángulo distinto para cada uno y, con informe de Meta, primero los ángulos que no has usado.
 function topConMeta(){
- const cand=RADAR.items.filter(i=>i.estado==="confirmado"||i.estado==="anunciado");
- if(!META||!cand.length)return;
- const ord=cand.map((i,k)=>({i,k,m:metaFor(i)})).sort((a,b)=>((a.m&&a.m.fatiga)?1:0)-((b.m&&b.m.fatiga)?1:0)||a.k-b.k).slice(0,3);
- RADAR.top=ord.map((x,n)=>({n:n+1,t:x.i.titulo,p:`${x.i.tipo}. `+(x.m&&x.m.total?(x.m.libres.length?`Ángulo que no has usado: ${ANG[x.m.libres[0]].n}.`:`Ya lo publicaste ${x.m.total} veces; cambia el enfoque.`)+(x.m.fatiga?" Posible fatiga.":""):x.i.angulo)}));
+ let cand=RADAR.items.filter(i=>i.estado==="confirmado"||i.estado==="anunciado").map((i,k)=>({i,k,m:META?metaFor(i):null}));
+ cand.sort((a,b)=>((a.m&&a.m.fatiga)?1:0)-((b.m&&b.m.fatiga)?1:0)||a.k-b.k);
+ const top=[],progs=new Set(),usados=new Set();
+ for(const ronda of [true,false])for(const x of cand){
+  if(top.length>=3)break;const prog=x.i.programa||x.i.id;
+  if(top.some(t=>t.x===x)||(ronda&&progs.has(prog)))continue;
+  const ops=(x.i.angs_disp&&x.i.angs_disp.length?x.i.angs_disp:(TEMAS[x.i.id]&&TEMAS[x.i.id].angs)||["novedad"]).filter(a=>FRASE[a]);
+  const libres=x.m?ops.filter(a=>!x.m.usados[a]):ops;
+  const a=libres.find(z=>!usados.has(z))||ops.find(z=>!usados.has(z))||ops[0]||"novedad";
+  top.push({x,a,prog});progs.add(prog);usados.add(a);
+ }
+ RADAR.top=top.map((t,n)=>{const m=t.x.m;let p=`${t.prog===t.x.i.id?"":t.prog+". "}Ángulo: ${FRASE[t.a]}.`;
+  if(m&&m.total)p+=` Ya lo publicaste ${m.total} ${m.total===1?"vez":"veces"}${m.usados[t.a]?"; este ángulo ya lo usaste, cámbiale el enfoque":"; este ángulo aún no lo usas"}.${m.fatiga?" Posible fatiga.":""}`;
+  if(t.x.i.estado==="anunciado")p+=" Es anuncio: no digas que ya hay registro.";
+  return{n:n+1,t:t.x.i.titulo,p}});
 }
+
 function cargar(d,avisar){
  if(!d||!Array.isArray(d.items))return false;
  const antes=new Set(RADAR.items.map(i=>i.id+"@"+i.agregado));

@@ -40,6 +40,23 @@
     novedad: ["2027", "nuevo", "nueva", "cambia", "aumento", "anuncia"],
     consulta: ["folio", "consulta", "estatus", "resultado"],
   };
+  // Programa al que pertenece cada comunicado (para no repetir el mismo programa en el top).
+  const PROGRAMAS = [
+    ["rita cetina", "Beca Rita Cetina"], ["benito juarez", "Becas Benito Juárez"], ["escribiendo el futuro", "Becas Benito Juárez"],
+    ["gertrudis bocanegra", "Becas Benito Juárez"], ["discapacidad", "Pensión Discapacidad"], ["adultas mayores", "Pensión Adultos Mayores"],
+    ["adultos mayores", "Pensión Adultos Mayores"], ["mujeres bienestar", "Pensión Mujeres Bienestar"], ["construyendo el futuro", "Jóvenes Construyendo el Futuro"],
+    ["sembrando vida", "Sembrando Vida"], ["mejoramiento de vivienda", "Mejoramiento de Vivienda"], ["vivienda", "Vivienda Bienestar"], ["conavi", "Vivienda Bienestar"],
+    ["salud casa", "Salud Casa por Casa"], ["tarjeta rosa", "Tarjeta Rosa"], ["programas de bienestar", "Programas de Bienestar"], ["pension", "Pensiones Bienestar"], ["beca", "Becas"],
+  ];
+  // Ángulos posibles según el tipo de comunicado (el orden es la preferencia).
+  const ANG_TIPO = {
+    Pago: ["pago", "consulta", "problemas", "quien", "monto"],
+    "Registro / convocatoria": ["registro", "requisitos", "quien", "problemas"],
+    Entrega: ["quien", "requisitos", "novedad", "consulta"],
+    Resultados: ["consulta", "quien", "problemas"],
+    Comunicado: ["novedad", "quien"],
+    anunciado: ["novedad", "quien", "monto"],
+  };
   const VACIAS = new Set("de la el los las del en y a para por con que se su al un una es lo como mas o sus este esta estos estas son fue ha han sobre entre hasta desde inicia inician seran sera realiza realizan anuncia presenta gobierno mexico secretaria nacional todo pais familias millones personas boletin comunicado firma mediante parte".split(" "));
   const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 
@@ -205,6 +222,9 @@
       dato += ms.length ? ` Montos que dice el comunicado: ${ms.join(", ")}.` : " Monto no publicado en el comunicado.";
 
       const angs = Object.keys(ANG).filter(k => has(t, ANG[k]).length);
+      const programa = (PROGRAMAS.find(([k]) => nz(c.titulo).includes(k)) || PROGRAMAS.find(([k]) => t.includes(k)) || [null, c.titulo.slice(0, 40)])[1];
+      const angs_disp = [...new Set([...(ANG_TIPO[estado === "anunciado" ? "anunciado" : tipo] || ANG_TIPO.Comunicado), ...angs])]
+        .filter(a => a !== "monto" || ms.length);
       const claves = [...new Set(nz(c.titulo).replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(w => w.length >= 4 && !VACIAS.has(w)))].slice(0, 5);
       const id = slug(c.titulo);
       const meta = usoMeta(op.meta, claves, hoy);
@@ -221,9 +241,9 @@
         id, agregado: old && old.url === c.url ? old.agregado : iso(hoy),
         titulo: c.titulo, alcance: "Nacional", lugar: lugar ? "Menciona: " + lugar[0] : "",
         estado, tipo, fecha: c.fecha ? bonita(c.fecha) : "—", dato, url: c.url, url2: "",
-        angulo: sugerirAngulo(angs, meta, estado), fuente: c.fuente, _score: score,
+        angulo: sugerirAngulo(angs_disp, meta, estado), fuente: c.fuente, programa, angs_disp, _score: score,
       });
-      temas[id] = { claves, angs: angs.length ? angs : ["novedad"] };
+      temas[id] = { claves, angs: angs_disp.length ? angs_disp : ["novedad"] };
     }
 
     // trampas: comunicados viejos cuyo título parece de este mes
@@ -239,8 +259,7 @@
     }
 
     items.sort((a, b) => b._score - a._score);
-    const top = items.filter(i => i.estado === "confirmado" || i.estado === "anunciado").slice(0, 3)
-      .map((i, k) => ({ n: k + 1, t: i.titulo, p: `${i.tipo}. ${i.angulo}` }));
+    const top = elegirTop(items);
     items.forEach(i => delete i._score);
 
     const okF = estadoFuentes.filter(f => f.ok).length;
@@ -251,6 +270,28 @@
     return { corte, alerta, top, items, temas, fuentes: estadoFuentes };
   }
 
+  // Top 3: programas distintos y un ángulo distinto para cada uno.
+  const FRASE = {
+    pago: "Qué día te toca cobrar según el calendario oficial", consulta: "Cómo saber si ya te depositaron o en qué va tu trámite",
+    problemas: "Qué hacer si no te llegó o hay un error", quien: "Quién recibe este apoyo", monto: "Cuánto reciben, con el monto oficial",
+    registro: "Cómo y dónde registrarse", requisitos: "Qué documentos necesitas", novedad: "Qué se anunció y qué cambia",
+  };
+  function elegirTop(items, usadoMeta) {
+    const top = [], progs = new Set(), angsUsados = new Set();
+    const cand = items.filter(i => i.estado === "confirmado" || i.estado === "anunciado");
+    for (const ronda of [true, false]) {
+      for (const i of cand) {
+        if (top.length >= 3) break;
+        if (top.includes(i) || (ronda && progs.has(i.programa))) continue;
+        const ops = (i.angs_disp && i.angs_disp.length ? i.angs_disp : ["novedad"]);
+        const libres = usadoMeta ? ops.filter(a => !usadoMeta(i, a)) : ops;
+        const a = libres.find(x => !angsUsados.has(x)) || ops.find(x => !angsUsados.has(x)) || ops[0];
+        top.push(i); progs.add(i.programa); angsUsados.add(a);
+        i._a = a;
+      }
+    }
+    return top.map((i, k) => { const r = { n: k + 1, t: i.titulo, p: `${i.programa}. Ángulo: ${FRASE[i._a]}.${i.estado === "anunciado" ? " Es anuncio: no digas que ya hay registro." : ""}`, ang: i._a }; delete i._a; return r; });
+  }
   const NOMBRE_ANG = { pago: "fechas de pago", registro: "cómo registrarse", requisitos: "requisitos", monto: "monto", quien: "quién califica", problemas: "problemas comunes", novedad: "qué cambia", consulta: "consulta de folio o estatus" };
   function sugerirAngulo(angs, meta, estado) {
     if (estado === "descartado") return "No publicar.";
@@ -264,7 +305,7 @@
     return `Ángulo sugerido: ${NOMBRE_ANG[op[0]]}${estado === "anunciado" ? ", sin decir que ya hay registro" : ""}.`;
   }
 
-  const api = { buscar, parseArchive, parseArticulo, resumen, montos, FUENTES, nz };
+  const api = { buscar, elegirTop, FRASE, parseArchive, parseArticulo, resumen, montos, FUENTES, nz };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.RadarMotor = api;
 })(typeof window !== "undefined" ? window : globalThis);
