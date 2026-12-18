@@ -1,5 +1,5 @@
 {
- "corte": "jueves, 17 de diciembre de 2026, 7:21 p.m. CDMX",
+ "corte": "jueves, 17 de diciembre de 2026, 7:32 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -543,32 +543,12 @@
  },
  "fuentes": [
   {
-   "n": "Bienestar",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Becas Benito Juárez",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "STPS",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Presidencia",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Sedatu",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "SEP",
+   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -581,10 +561,30 @@
    "n": "Mujeres",
    "ok": true,
    "n_items": 9
+  },
+  {
+   "n": "SEP",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "STPS",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Sedatu",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Presidencia",
+   "ok": true,
+   "n_items": 9
   }
  ],
- "generado": "2026-12-18T01:21:38.254Z",
- "duracion_s": 1,
- "run": "50200413686",
- "quien": "prueba"
+ "generado": "2026-12-18T01:32:06.122Z",
+ "duracion_s": 2,
+ "run": "50201890805",
+ "quien": "Elio"
 }
