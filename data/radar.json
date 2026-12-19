@@ -1,5 +1,5 @@
 {
- "corte": "jueves, 17 de diciembre de 2026, 10:15 p.m. CDMX",
+ "corte": "viernes, 18 de diciembre de 2026, 7:19 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -161,6 +161,28 @@
    ]
   },
   {
+   "id": "boletin-433-mario-delgado-anuncia-receso-escolar-de-invierno",
+   "agregado": "2026-12-19",
+   "titulo": "Boletín 433. Mario Delgado anuncia receso escolar de invierno para más de 34 millones de estudiantes y 2.1 millones de docentes",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "18 dic 2026",
+   "dato": "● El periodo vacacional iniciará el 21 de diciembre y concluirá el 6 de enero de 2027; las actividades escolares se reanudarán el 7 de enero, destacó ● Invitó a aprovechar estos días para jugar, realizar actividades recreativas y compartir tiempo de calidad, privilegiando la convivencia sin el uso de teléfonos celulares El secretario de Educación Pública, Mario Delgado Carrillo, informó que este viernes 18 de diciembre concluyen las actividades escolares de 2026 para más de 34 millones de estudiantes y 2.1 millones de maestros y maestros de educación básica, media superior y superior, en un total de 263 mil 530 escuelas, quienes disfrutarán de… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/sep/prensa/boletin-433-mario-delgado-anuncia-receso-escolar-de-invierno-para-mas-de-34-millones-de-estudiantes-y-2-1-millones-de-docentes",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "SEP",
+   "programa": "Becas",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "pago",
+    "consulta"
+   ]
+  },
+  {
    "id": "presenta-sedatu-avances-en-politica-de-vivienda-12-millones-",
    "agregado": "2026-12-18",
    "titulo": "Presenta Sedatu avances en política de vivienda, 12 millones de familias serán beneficiadas a través del Programa de Vivienda Bienestar",
@@ -178,6 +200,28 @@
    "angs_disp": [
     "novedad",
     "quien"
+   ]
+  },
+  {
+   "id": "presenta-secretaria-de-las-mujeres-diagnostico-cuidados-en-e",
+   "agregado": "2026-12-19",
+   "titulo": "Presenta Secretaría de las Mujeres diagnóstico “Cuidados en el territorio” realizado con las 32 entidades federativas",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "18 dic 2026",
+   "dato": "La Secretaría de las Mujeres presentó el diagnóstico “Cuidados en el Territorio”, elaborado con la participación de las 32 entidades federativas que integran la Comisión para la Transformación Humanista de los Cuidados. La presentación estuvo a cargo de la subsecretaria de Igualdad Sustantiva, María Elvira Concheiro Bórquez, y… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/presenta-secretaria-de-las-mujeres-diagnostico-cuidados-en-el-territorio-realizado-con-las-32-entidades-federativas",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Mujeres",
+   "programa": "Pensión Discapacidad",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "pago",
+    "consulta"
    ]
   },
   {
@@ -201,6 +245,28 @@
     "pago",
     "registro",
     "requisitos",
+    "problemas",
+    "consulta"
+   ]
+  },
+  {
+   "id": "mexico-se-suma-a-la-coalicion-internacional-para-poner-fin-a",
+   "agregado": "2026-12-19",
+   "titulo": "México se suma a la Coalición Internacional para Poner Fin a la Violencia contra las Mujeres y las Niñas",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "18 dic 2026",
+   "dato": "Los gobiernos de México y del Reino Unido anuncian la incorporación de México a la Coalición Internacional para Poner Fin a la Violencia contra las Mujeres y las Niñas, una iniciativa encabezada por el Gobierno del Reino Unido para acelerar la acción mundial frente a una de las violaciones de los derechos humanos más… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/mexico-se-suma-a-la-coalicion-internacional-para-poner-fin-a-la-violencia-contra-las-mujeres-y-las-ninas-443561",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Mujeres",
+   "programa": "México se suma a la Coalición Internacio",
+   "angs_disp": [
+    "novedad",
+    "quien",
     "problemas",
     "consulta"
    ]
@@ -349,69 +415,6 @@
     "novedad",
     "quien"
    ]
-  },
-  {
-   "id": "mas-de-150-presidentas-municipales-firman-decalogo-por-una-v",
-   "agregado": "2026-12-18",
-   "titulo": "Más de 150 presidentas municipales firman Decálogo por una Vida Libre de Violencias impulsado por la Secretaría de las Mujeres",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "15 dic 2026",
-   "dato": "Durante el encuentro “Mujeres que gobiernan, municipios que transforman”, más de 150 presidentas municipales y alcaldesas de todo el país acordaron una agenda común para prevenir, atender y erradicar las violencias de género desde el ámbito local. Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/mas-de-150-presidentas-municipales-firman-decalogo-por-una-vida-libre-de-violencias-impulsado-por-la-secretaria-de-las-mujeres",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres",
-   "programa": "Más de 150 presidentas municipales firma",
-   "angs_disp": [
-    "novedad",
-    "quien"
-   ]
-  },
-  {
-   "id": "centro-de-justicia-para-las-mujeres-en-tonala-chiapas-amplia",
-   "agregado": "2026-12-18",
-   "titulo": "Centro de Justicia para las Mujeres en Tonalá, Chiapas, ampliará la atención y el acceso a la justicia en la región de la Costa",
-   "alcance": "Nacional",
-   "lugar": "Menciona: chiapas",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "14 dic 2026",
-   "dato": "Con el propósito de acercar a las mujeres servicios especializados para la prevención y atención de la violencia de género, la Secretaría de las Mujeres, junto con autoridades federales, locales y activistas de la región de la Costa, inauguró un nuevo Centro de Justicia para las Mujeres en Tonalá, Chiapas. Montos que dice el comunicado: 212 mil 124 pesos.",
-   "url": "https://www.gob.mx/mujeres/prensa/centro-de-justicia-para-las-mujeres-en-tonala-chiapas-ampliara-la-atencion-y-el-acceso-a-la-justicia-en-la-region-de-la-costa",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres",
-   "programa": "Centro de Justicia para las Mujeres en T",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "monto",
-    "problemas"
-   ]
-  },
-  {
-   "id": "boletin-426-estudiantes-del-conalep-representan-a-mexico-en-",
-   "agregado": "2026-12-18",
-   "titulo": "Boletín 426. Estudiantes del Conalep representan a México en mundial de robótica educativa en Shanghái, China: Mario Delgado",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "12 dic 2026",
-   "dato": "● Informó que las y los estudiantes del Estado de México y Guanajuato competirán este 12 y 13 de diciembre en el World Educational Robot Contest en el país asiático, tras obtener su pase en la final nacional del Torneo WER México 2026, frente a más de 75 equipos Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/sep/prensa/boletin-426-estudiantes-del-conalep-representan-a-mexico-en-mundial-de-robotica-educativa-en-shanghai-china-mario-delgado",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "SEP",
-   "programa": "Boletín 426. Estudiantes del Conalep rep",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "problemas"
-   ]
   }
  ],
  "temas": {
@@ -521,6 +524,21 @@
     "monto"
    ]
   },
+  "mexico-se-suma-a-la-coalicion-internacional-para-poner-fin-a": {
+   "claves": [
+    "suma",
+    "coalicion",
+    "internacional",
+    "poner",
+    "violencia"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "problemas",
+    "consulta"
+   ]
+  },
   "boletin-430-entrega-sep-computadoras-a-estudiantes-de-la-sec": {
    "claves": [
     "entrega",
@@ -581,6 +599,36 @@
     "consulta"
    ]
   },
+  "boletin-433-mario-delgado-anuncia-receso-escolar-de-invierno": {
+   "claves": [
+    "mario",
+    "delgado",
+    "receso",
+    "escolar",
+    "invierno"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "pago",
+    "consulta"
+   ]
+  },
+  "presenta-secretaria-de-las-mujeres-diagnostico-cuidados-en-e": {
+   "claves": [
+    "mujeres",
+    "diagnostico",
+    "cuidados",
+    "territorio",
+    "realizado"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "pago",
+    "consulta"
+   ]
+  },
   "ejecutivo-federal-propone-declarar-2027-ano-de-gertrudis-boc": {
    "claves": [
     "ejecutivo",
@@ -637,68 +685,16 @@
     "novedad",
     "quien"
    ]
-  },
-  "mas-de-150-presidentas-municipales-firman-decalogo-por-una-v": {
-   "claves": [
-    "presidentas",
-    "municipales",
-    "firman",
-    "decalogo",
-    "vida"
-   ],
-   "angs": [
-    "novedad",
-    "quien"
-   ]
-  },
-  "centro-de-justicia-para-las-mujeres-en-tonala-chiapas-amplia": {
-   "claves": [
-    "centro",
-    "justicia",
-    "mujeres",
-    "tonala",
-    "chiapas"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "monto",
-    "problemas"
-   ]
-  },
-  "boletin-426-estudiantes-del-conalep-representan-a-mexico-en-": {
-   "claves": [
-    "estudiantes",
-    "conalep",
-    "representan",
-    "mundial",
-    "robotica"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "problemas"
-   ]
   }
  },
  "fuentes": [
-  {
-   "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Bienestar",
-   "ok": true,
-   "n_items": 9
-  },
   {
    "n": "CONAVI",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "SEP",
+   "n": "Becas Benito Juárez",
    "ok": true,
    "n_items": 9
   },
@@ -708,7 +704,7 @@
    "n_items": 9
   },
   {
-   "n": "Sedatu",
+   "n": "SEP",
    "ok": true,
    "n_items": 9
   },
@@ -718,13 +714,23 @@
    "n_items": 9
   },
   {
+   "n": "Bienestar",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Sedatu",
+   "ok": true,
+   "n_items": 9
+  },
+  {
    "n": "STPS",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-18T04:15:14.683Z",
+ "generado": "2026-12-19T01:19:48.396Z",
  "duracion_s": 1,
- "run": "50223234286",
+ "run": "50424421666",
  "quien": "Katherine"
 }
