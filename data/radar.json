@@ -1,5 +1,5 @@
 {
- "corte": "viernes, 18 de diciembre de 2026, 7:19 p.m. CDMX",
+ "corte": "viernes, 18 de diciembre de 2026, 7:27 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -689,12 +689,7 @@
  },
  "fuentes": [
   {
-   "n": "CONAVI",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Becas Benito Juárez",
+   "n": "STPS",
    "ok": true,
    "n_items": 9
   },
@@ -704,12 +699,7 @@
    "n_items": 9
   },
   {
-   "n": "SEP",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Presidencia",
+   "n": "Becas Benito Juárez",
    "ok": true,
    "n_items": 9
   },
@@ -719,18 +709,28 @@
    "n_items": 9
   },
   {
-   "n": "Sedatu",
+   "n": "CONAVI",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "STPS",
+   "n": "Presidencia",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "SEP",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Sedatu",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-19T01:19:48.396Z",
+ "generado": "2026-12-19T01:27:58.429Z",
  "duracion_s": 1,
- "run": "50424421666",
- "quien": "Katherine"
+ "run": "50425330856",
+ "quien": "Elio"
 }
