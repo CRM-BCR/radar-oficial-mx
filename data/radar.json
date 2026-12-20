@@ -1,5 +1,5 @@
 {
- "corte": "viernes, 18 de diciembre de 2026, 7:27 p.m. CDMX",
+ "corte": "sábado, 19 de diciembre de 2026, 8:08 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -293,45 +293,45 @@
    ]
   },
   {
-   "id": "en-el-segundo-piso-de-la-cuarta-transformacion-los-programas",
-   "agregado": "2026-12-18",
-   "titulo": "En el segundo piso de la Cuarta Transformación, los Programas de Bienestar se amplían y fortalecen",
+   "id": "boletin-435-fortalece-sep-infraestructura-educativa-en-san-q",
+   "agregado": "2026-12-20",
+   "titulo": "Boletín 435. Fortalece SEP infraestructura educativa en San Quintín con nuevos apoyos, preparatorias y transporte gratuito: Mario Delgado",
    "alcance": "Nacional",
    "lugar": "",
    "estado": "porconfirmar",
    "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "5 nov 2026",
-   "dato": "Los gobiernos de la Transformación dan resultados, un ejemplo de ello son los Programas de Bienestar que hoy se han ampliado y llegan a 42.8 millones de mexicanas y mexicanos, 10.7 millones más que el año pasado, en 2026, se invierte un billón de pesos, señaló la secretaria de Bienestar, Leticia Ramírez Amaya, al comparecer como… Montos que dice el comunicado: 6 mil 400 pesos, 527 mil millones de pesos, 3 mil 300 pesos, 36 mil millones de pesos.",
-   "url": "https://www.gob.mx/bienestar/prensa/en-el-segundo-piso-de-la-cuarta-transformacion-los-programas-de-bienestar-se-amplian-y-fortalecen-en-2026-se-invierten-mas-de-un-billon-de-pesos",
+   "fecha": "19 dic 2026",
+   "dato": "● La Escuela es Nuestra otorgará un segundo apoyo a 170 planteles; seis rutas de transporte gratuito benefician a más de 6 mil estudiantes de 13 preparatorias Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/sep/prensa/boletin-435-fortalece-sep-infraestructura-educativa-en-san-quintin-con-nuevos-apoyos-preparatorias-y-transporte-gratuito-mario-delgado",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Bienestar",
-   "programa": "Programas de Bienestar",
+   "fuente": "SEP",
+   "programa": "Boletín 435. Fortalece SEP infraestructu",
    "angs_disp": [
     "novedad",
     "quien",
-    "monto",
-    "consulta"
+    "registro"
    ]
   },
   {
-   "id": "gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embar",
-   "agregado": "2026-12-18",
-   "titulo": "Gobierno de México fortalece acciones para prevenir el embarazo infantil y proteger a niñas y adolescentes",
+   "id": "mas-de-400-mujeres-participan-en-encuentro-estatal-de-lidera",
+   "agregado": "2026-12-20",
+   "titulo": "Más de 400 mujeres participan en Encuentro Estatal de Liderazgos Comunitarios de Chiapas",
    "alcance": "Nacional",
-   "lugar": "",
+   "lugar": "Menciona: chiapas",
    "estado": "porconfirmar",
    "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "15 dic 2026",
-   "dato": "El Gobierno de México fortalecerá las acciones para prevenir el embarazo infantil y adolescente, combatir la violencia sexual y garantizar la protección de niñas y adolescentes en todo el país, conforme a los acuerdos adoptados por el Grupo Interinstitucional para la Prevención del Embarazo en Adolescentes (GIPEA). Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embarazo-infantil-y-proteger-a-ninas-y-adolescentes",
+   "fecha": "19 dic 2026",
+   "dato": "Con la participación de más de 400 mujeres provenientes de los 124 municipios de Chiapas, se llevó a cabo la entrega de reconocimientos a Tejedoras de la Patria y se realizó el Encuentro Estatal de Liderazgos Comunitarios, un espacio para visibilizar la contribución de las mujeres que, desde sus comunidades, impulsan la… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/mas-de-400-mujeres-participan-en-encuentro-estatal-de-liderazgos-comunitarios-de-chiapas",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
    "fuente": "Mujeres",
-   "programa": "Becas Benito Juárez",
+   "programa": "Más de 400 mujeres participan en Encuent",
    "angs_disp": [
     "novedad",
-    "quien"
+    "quien",
+    "problemas"
    ]
   },
   {
@@ -584,19 +584,32 @@
     "monto"
    ]
   },
-  "en-el-segundo-piso-de-la-cuarta-transformacion-los-programas": {
+  "boletin-435-fortalece-sep-infraestructura-educativa-en-san-q": {
    "claves": [
-    "segundo",
-    "piso",
-    "cuarta",
-    "transformacion",
-    "programas"
+    "fortalece",
+    "infraestructura",
+    "educativa",
+    "quintin",
+    "nuevos"
    ],
    "angs": [
     "novedad",
     "quien",
-    "monto",
-    "consulta"
+    "registro"
+   ]
+  },
+  "mas-de-400-mujeres-participan-en-encuentro-estatal-de-lidera": {
+   "claves": [
+    "mujeres",
+    "participan",
+    "encuentro",
+    "estatal",
+    "liderazgos"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "problemas"
    ]
   },
   "boletin-433-mario-delgado-anuncia-receso-escolar-de-invierno": {
@@ -672,39 +685,21 @@
     "problemas",
     "consulta"
    ]
-  },
-  "gobierno-de-mexico-fortalece-acciones-para-prevenir-el-embar": {
-   "claves": [
-    "fortalece",
-    "acciones",
-    "prevenir",
-    "embarazo",
-    "infantil"
-   ],
-   "angs": [
-    "novedad",
-    "quien"
-   ]
   }
  },
  "fuentes": [
   {
-   "n": "STPS",
+   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "Mujeres",
+   "n": "SEP",
    "ok": true,
    "n_items": 9
   },
   {
    "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -719,18 +714,23 @@
    "n_items": 9
   },
   {
-   "n": "SEP",
+   "n": "Sedatu",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "Sedatu",
+   "n": "STPS",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Mujeres",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-19T01:27:58.429Z",
- "duracion_s": 1,
- "run": "50425330856",
- "quien": "Elio"
+ "generado": "2026-12-20T02:08:53.156Z",
+ "duracion_s": 2,
+ "run": "50568689616",
+ "quien": "Neidy"
 }
