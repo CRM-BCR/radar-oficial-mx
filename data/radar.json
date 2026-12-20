@@ -1,5 +1,5 @@
 {
- "corte": "sábado, 19 de diciembre de 2026, 8:08 p.m. CDMX",
+ "corte": "domingo, 20 de diciembre de 2026, 4:54 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -16,9 +16,9 @@
   },
   {
    "n": 3,
-   "t": "En 2027, serán más de 63 mil mdp para la Pensión para Personas con Discapacidad y 900 mdp en becas de rehabilitación en Teletón",
-   "p": "Pensión Discapacidad. Ángulo: Qué se anunció y qué cambia. Es anuncio: no digas que ya hay registro.",
-   "ang": "novedad"
+   "t": "Presidenta entrega 228 viviendas de Conavi en Los Cabos, Baja California Sur, cuna del programa de Vivienda para el Bienestar",
+   "p": "Vivienda Bienestar. Ángulo: Quién recibe este apoyo.",
+   "ang": "quien"
   }
  ],
  "items": [
@@ -89,6 +89,28 @@
     "problemas",
     "quien",
     "novedad"
+   ]
+  },
+  {
+   "id": "presidenta-entrega-228-viviendas-de-conavi-en-los-cabos-baja",
+   "agregado": "2026-12-20",
+   "titulo": "Presidenta entrega 228 viviendas de Conavi en Los Cabos, Baja California Sur, cuna del programa de Vivienda para el Bienestar",
+   "alcance": "Nacional",
+   "lugar": "Menciona: baja california",
+   "estado": "confirmado",
+   "tipo": "Entrega",
+   "fecha": "20 dic 2026",
+   "dato": "Desde Los Cabos, la Presidenta de México, Claudia Sheinbaum Pardo, entregó las primeras 228 viviendas de 704 que conformarán al Fraccionamiento “Yenekamú” de la Comisión Nacional de Vivienda (Conavi), en Baja California Sur, cuna del programa de Vivienda para el Bienestar, el cual tiene una meta de 46 mil 930 nuevas casas en la… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/presidencia/prensa/presidenta-entrega-228-viviendas-de-conavi-en-los-cabos-baja-california-sur-cuna-del-programa-de-vivienda-para-el-bienestar",
+   "url2": "",
+   "angulo": "Ángulo sugerido: quién califica.",
+   "fuente": "Presidencia",
+   "programa": "Vivienda Bienestar",
+   "angs_disp": [
+    "quien",
+    "requisitos",
+    "novedad",
+    "consulta"
    ]
   },
   {
@@ -221,31 +243,6 @@
     "novedad",
     "quien",
     "pago",
-    "consulta"
-   ]
-  },
-  {
-   "id": "establece-secretaria-del-trabajo-disposiciones-para-implemen",
-   "agregado": "2026-12-18",
-   "titulo": "Establece Secretaria del Trabajo disposiciones para implementar el Registro Electrónico de la Jornada Laboral",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "16 dic 2026",
-   "dato": "La Secretaría del Trabajo y Previsión Social (STPS) publicó en el Diario Oficial de la Federación (DOF) las Disposiciones de carácter general que determinan el ámbito de aplicación y excepción del Registro Electrónico de la Jornada Laboral, instrumento que establece las condiciones para documentar de manera confiable el tiempo… De acuerdo con las disposiciones, los sistemas electrónicos deberán registrar la fecha y hora de inicio y conclusión de la jornada, las horas ordinarias y extraordinarias, así como las incidencias y, en su caso, los periodos de descanso. La información deberá permitir identificar tanto a la persona empleadora por nombre o razón… Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/stps/prensa/establece-secretaria-del-trabajo-disposiciones-para-implementar-el-registro-electronico-de-la-jornada-laboral",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "STPS",
-   "programa": "Establece Secretaria del Trabajo disposi",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "pago",
-    "registro",
-    "requisitos",
-    "problemas",
     "consulta"
    ]
   },
@@ -432,6 +429,21 @@
     "problemas",
     "quien",
     "novedad"
+   ]
+  },
+  "presidenta-entrega-228-viviendas-de-conavi-en-los-cabos-baja": {
+   "claves": [
+    "presidenta",
+    "entrega",
+    "viviendas",
+    "conavi",
+    "cabos"
+   ],
+   "angs": [
+    "quien",
+    "requisitos",
+    "novedad",
+    "consulta"
    ]
   },
   "entregan-sedatu-bienestar-y-conavi-304-apoyos-de-mejoramient": {
@@ -667,44 +679,11 @@
     "novedad",
     "quien"
    ]
-  },
-  "establece-secretaria-del-trabajo-disposiciones-para-implemen": {
-   "claves": [
-    "establece",
-    "trabajo",
-    "disposiciones",
-    "implementar",
-    "registro"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "pago",
-    "registro",
-    "requisitos",
-    "problemas",
-    "consulta"
-   ]
   }
  },
  "fuentes": [
   {
-   "n": "Bienestar",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "SEP",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "CONAVI",
+   "n": "STPS",
    "ok": true,
    "n_items": 9
   },
@@ -714,12 +693,22 @@
    "n_items": 9
   },
   {
+   "n": "SEP",
+   "ok": true,
+   "n_items": 9
+  },
+  {
    "n": "Sedatu",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "STPS",
+   "n": "Becas Benito Juárez",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -727,10 +716,15 @@
    "n": "Mujeres",
    "ok": true,
    "n_items": 9
+  },
+  {
+   "n": "CONAVI",
+   "ok": true,
+   "n_items": 9
   }
  ],
- "generado": "2026-12-20T02:08:53.156Z",
+ "generado": "2026-12-20T22:54:04.226Z",
  "duracion_s": 2,
- "run": "50568689616",
- "quien": "Neidy"
+ "run": "50691245367",
+ "quien": "Elio"
 }
