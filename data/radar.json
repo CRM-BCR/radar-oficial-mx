@@ -1,5 +1,5 @@
 {
- "corte": "domingo, 20 de diciembre de 2026, 4:54 p.m. CDMX",
+ "corte": "domingo, 20 de diciembre de 2026, 7:39 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -683,7 +683,7 @@
  },
  "fuentes": [
   {
-   "n": "STPS",
+   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -693,22 +693,7 @@
    "n_items": 9
   },
   {
-   "n": "SEP",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Sedatu",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -718,13 +703,28 @@
    "n_items": 9
   },
   {
+   "n": "Sedatu",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "STPS",
+   "ok": true,
+   "n_items": 9
+  },
+  {
    "n": "CONAVI",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "SEP",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-20T22:54:04.226Z",
+ "generado": "2026-12-21T01:39:45.512Z",
  "duracion_s": 2,
- "run": "50691245367",
- "quien": "Elio"
+ "run": "50708912541",
+ "quien": "Neidy"
 }
