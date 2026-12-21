@@ -1,5 +1,5 @@
 {
- "corte": "domingo, 20 de diciembre de 2026, 7:39 p.m. CDMX",
+ "corte": "domingo, 20 de diciembre de 2026, 7:47 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -683,17 +683,7 @@
  },
  "fuentes": [
   {
-   "n": "Bienestar",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Presidencia",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Becas Benito Juárez",
+   "n": "SEP",
    "ok": true,
    "n_items": 9
   },
@@ -703,12 +693,7 @@
    "n_items": 9
   },
   {
-   "n": "Sedatu",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "STPS",
+   "n": "Presidencia",
    "ok": true,
    "n_items": 9
   },
@@ -718,13 +703,28 @@
    "n_items": 9
   },
   {
-   "n": "SEP",
+   "n": "STPS",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Becas Benito Juárez",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Bienestar",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Sedatu",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-21T01:39:45.512Z",
- "duracion_s": 2,
- "run": "50708912541",
+ "generado": "2026-12-21T01:47:17.621Z",
+ "duracion_s": 1,
+ "run": "50709729017",
  "quien": "Neidy"
 }
