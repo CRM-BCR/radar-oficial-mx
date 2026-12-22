@@ -1,17 +1,17 @@
 {
- "corte": "domingo, 20 de diciembre de 2026, 7:47 p.m. CDMX",
+ "corte": "lunes, 21 de diciembre de 2026, 6:40 p.m. CDMX",
  "alerta": "",
  "top": [
   {
    "n": 1,
-   "t": "Boletín 429. Inicia dispersión de la Beca Rita Cetina para 5.2 millones de estudiantes de secundaria: Mario Delgado",
-   "p": "Beca Rita Cetina. Ángulo: Qué día te toca cobrar según el calendario oficial.",
+   "t": "Calendario de pagos – bimestre noviembre - diciembre de las Becas “Benito Juárez”, “Jóvenes Escribiendo el Futuro” y “Gertrudis Bocanegra”",
+   "p": "Becas Benito Juárez. Ángulo: Qué día te toca cobrar según el calendario oficial.",
    "ang": "pago"
   },
   {
    "n": 2,
-   "t": "Calendario de pagos – bimestre noviembre - diciembre de las Becas “Benito Juárez”, “Jóvenes Escribiendo el Futuro” y “Gertrudis Bocanegra”",
-   "p": "Becas Benito Juárez. Ángulo: Cómo saber si ya te depositaron o en qué va tu trámite.",
+   "t": "Calendario de pagos – bimestre noviembre - diciembre de la Beca Universal “Rita Cetina” de Educación Básica",
+   "p": "Beca Rita Cetina. Ángulo: Cómo saber si ya te depositaron o en qué va tu trámite.",
    "ang": "consulta"
   },
   {
@@ -22,29 +22,6 @@
   }
  ],
  "items": [
-  {
-   "id": "boletin-429-inicia-dispersion-de-la-beca-rita-cetina-para-5-",
-   "agregado": "2026-12-18",
-   "titulo": "Boletín 429. Inicia dispersión de la Beca Rita Cetina para 5.2 millones de estudiantes de secundaria: Mario Delgado",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "confirmado",
-   "tipo": "Pago",
-   "fecha": "15 dic 2026",
-   "dato": "El secretario de Educación Pública, Mario Delgado Carrillo, informó que, a partir de hoy, 15 de diciembre, la SEP, a través de la Coordinación Nacional de Becas para el Bienestar (CNBB) y el Banco del Bienestar, inicia la dispersión de recursos de la Beca Universal Rita Cetina de continuidad para más de 5.2 millones de… Expuso que, de acuerdo con el calendario establecido, los depósitos se realizarán conforme a la inicial del primer apellido de la persona beneficiaria: martes 15, letras A y B; miércoles 16, C, D y E; jueves 17, F y G; y viernes 18, H, I, J, K y L. Montos que dice el comunicado: mil 900 pesos, 700 pesos.",
-   "url": "https://www.gob.mx/sep/prensa/boletin-429-inicia-dispersion-del-segundo-bimestre-de-la-beca-rita-cetina-para-5-2-millones-de-estudiantes-de-continuidad-de-nivel-secundaria-mario-delgado",
-   "url2": "",
-   "angulo": "Ángulo sugerido: fechas de pago.",
-   "fuente": "SEP",
-   "programa": "Beca Rita Cetina",
-   "angs_disp": [
-    "pago",
-    "consulta",
-    "problemas",
-    "quien",
-    "monto"
-   ]
-  },
   {
    "id": "calendario-de-pagos-bimestre-noviembre-diciembre-de-las-beca",
    "agregado": "2026-12-18",
@@ -114,6 +91,31 @@
    ]
   },
   {
+   "id": "boletin-437-la-sep-cierra-2026-con-mas-becas-escuelas-dignas",
+   "agregado": "2026-12-22",
+   "titulo": "Boletín 437. La SEP cierra 2026 con más becas, escuelas dignas y nuevos espacios educativos para millones de estudiantes: Mario Delgado",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "confirmado",
+   "tipo": "Registro / convocatoria",
+   "fecha": "21 dic 2026",
+   "dato": "&bull; Alcanza el sistema educativo una cobertura de 34.1 millones de estudiantes; las Becas para el Bienestar benefician a 19.9 millones de personas y tienen como meta llegar a 22 millones en 2026 Montos que dice el comunicado: 23 mil 320 millones de pesos, 76 mil 850 pesos.",
+   "url": "https://www.gob.mx/sep/prensa/boletin-437-la-sep-cierra-2026-con-mas-becas-escuelas-dignas-y-nuevos-espacios-educativos-para-millones-de-estudiantes-mario-delgado",
+   "url2": "",
+   "angulo": "Ángulo sugerido: cómo registrarse.",
+   "fuente": "SEP",
+   "programa": "Becas",
+   "angs_disp": [
+    "registro",
+    "requisitos",
+    "quien",
+    "problemas",
+    "monto",
+    "novedad",
+    "consulta"
+   ]
+  },
+  {
    "id": "en-2027-seran-mas-de-63-mil-mdp-para-la-pension-para-persona",
    "agregado": "2026-12-18",
    "titulo": "En 2027, serán más de 63 mil mdp para la Pensión para Personas con Discapacidad y 900 mdp en becas de rehabilitación en Teletón",
@@ -136,6 +138,29 @@
    ]
   },
   {
+   "id": "profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinald",
+   "agregado": "2026-12-22",
+   "titulo": "PROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "confirmado",
+   "tipo": "Pago",
+   "fecha": "21 dic 2026",
+   "dato": "● La Ley Federal del Trabajo establece que esta prestación debe pagarse antes del 20 de diciembre y equivale, como mínimo, a 15 días de salario. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/stps/prensa/profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinaldo-2026-vencio-el-plazo-legal-para-recibirlo",
+   "url2": "",
+   "angulo": "Ángulo sugerido: fechas de pago.",
+   "fuente": "STPS",
+   "programa": "PROFEDET llama a trabajadores a reclamar",
+   "angs_disp": [
+    "pago",
+    "consulta",
+    "problemas",
+    "quien",
+    "requisitos"
+   ]
+  },
+  {
    "id": "entregan-sedatu-bienestar-y-conavi-304-apoyos-de-mejoramient",
    "agregado": "2026-12-18",
    "titulo": "Entregan Sedatu, Bienestar y Conavi 304 apoyos de mejoramiento de vivienda en Atzacoaloya, Guerrero",
@@ -155,30 +180,6 @@
     "requisitos",
     "novedad",
     "consulta",
-    "monto"
-   ]
-  },
-  {
-   "id": "boletin-430-entrega-sep-computadoras-a-estudiantes-de-la-sec",
-   "agregado": "2026-12-18",
-   "titulo": "Boletín 430. Entrega SEP computadoras a estudiantes de la Secundaria General Macedonio Alcalá de Oaxaca: Mario Delgado",
-   "alcance": "Nacional",
-   "lugar": "Menciona: oaxaca",
-   "estado": "confirmado",
-   "tipo": "Entrega",
-   "fecha": "15 dic 2026",
-   "dato": "El secretario de Educación Pública, Mario Delgado Carrillo, informó que, por instrucciones de la Presidenta Claudia Sheinbaum Pardo, entregó 20 computadoras a estudiantes de la Escuela Secundaria General Macedonio Alcalá, en Oaxaca, luego de un video difundido por redes sociales donde las niñas y los niños mostraban equipos… Montos que dice el comunicado: 600 mil pesos.",
-   "url": "https://www.gob.mx/sep/prensa/boletin-430-entrega-sep-computadoras-a-estudiantes-de-la-secundaria-general-macedonio-alcala-de-oaxaca-mario-delgado",
-   "url2": "",
-   "angulo": "Ángulo sugerido: quién califica.",
-   "fuente": "SEP",
-   "programa": "Boletín 430. Entrega SEP computadoras a ",
-   "angs_disp": [
-    "quien",
-    "requisitos",
-    "novedad",
-    "consulta",
-    "registro",
     "monto"
    ]
   },
@@ -269,24 +270,48 @@
    ]
   },
   {
-   "id": "entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-",
-   "agregado": "2026-12-18",
-   "titulo": "Entre trazos, serigrafía y memoria histórica, premian a niñas, niños y adolescentes del Concurso Nacional de Dibujo “Margarita Maza” 2026",
+   "id": "presidenta-inaugura-hospital-regional-docente-del-imss-biene",
+   "agregado": "2026-12-22",
+   "titulo": "Presidenta inaugura Hospital Regional Docente del IMSS Bienestar de Tepic, Nayarit, con el mejor sistema de atención en el país",
+   "alcance": "Nacional",
+   "lugar": "Menciona: nayarit",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "21 dic 2026",
+   "dato": "La Presidenta de México, Claudia Sheinbaum Pardo, inauguró el Hospital Regional Docente del IMSS Bienestar en Tepic, Nayarit , el cual tendrá el mejor sistema de atención en todo el país; contará con el tomógrafo y el equipo de resonancia magnética más avanzados en territorio nacional, así como la mejor tecnología de hemodinamia… Montos que dice el comunicado: 10 mil millones de pesos.",
+   "url": "https://www.gob.mx/presidencia/prensa/presidenta-inaugura-hospital-regional-docente-del-imss-bienestar-de-tepic-nayarit-con-el-mejor-sistema-de-atencion-en-el-pais",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Presidencia",
+   "programa": "Presidenta inaugura Hospital Regional Do",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "pago",
+    "registro",
+    "monto",
+    "consulta"
+   ]
+  },
+  {
+   "id": "secretaria-de-las-mujeres-realiza-visitas-de-seguimiento-en-",
+   "agregado": "2026-12-22",
+   "titulo": "Secretaría de las Mujeres realiza visitas de seguimiento en Centros LIBRE de todo el país",
    "alcance": "Nacional",
    "lugar": "",
    "estado": "porconfirmar",
    "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "12 dic 2026",
-   "dato": "Con los lápices y colores como herramientas para volver a contarla historia, niñas, niños y adolescentes de distintos rincones del país llenaron de vida y memoria el Bosque de Chapultepec durante la premiación del Concurso Nacional de Dibujo“Margarita Maza” 2026. Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-ninos-y-adolescentes-del-concurso-nacional-de-dibujo-margarita-maza-2026",
+   "fecha": "21 dic 2026",
+   "dato": "La Secretaría de las Mujeres, encabezada por Laura Itzel Castillo Juárez, lleva a cabo una serie de visitas de seguimiento y supervisión para verificar la adecuada instalación, equipamiento y operación de los Centros LIBRE (Libertad, Igualdad, Bienestar, Redes comunitarias y Emancipación) en todo el país, en cumplimiento con los… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/secretaria-de-las-mujeres-realiza-visitas-de-seguimiento-en-centros-libre-de-todo-el-pais",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
    "fuente": "Mujeres",
-   "programa": "Beca Rita Cetina",
+   "programa": "Secretaría de las Mujeres realiza visita",
    "angs_disp": [
     "novedad",
     "quien",
-    "registro"
+    "consulta"
    ]
   },
   {
@@ -332,6 +357,27 @@
    ]
   },
   {
+   "id": "boletin-438-avanza-bachillerato-nacional-margarita-maza-haci",
+   "agregado": "2026-12-22",
+   "titulo": "Boletín 438. Avanza Bachillerato Nacional Margarita Maza hacia su consolidación; ya opera en 276 sedes atendiendo a más de 9 mil estudiantes",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "21 dic 2026",
+   "dato": "El Bachillerato Nacional Margarita Maza (BNMM), iniciativa de la presidenta Claudia Sheinbaum Pardo, avanza hacia su consolidación. Muestra de ello es que, en 2026, ya operan 276 sedes: 184 urbanas y 92 rurales, de las 360 previstas, informó el secretario de Educación Pública, Mario Delgado Carrillo. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/sep/prensa/boletin-438-avanza-el-bachillerato-nacional-margarita-maza-hacia-su-consolidacion-ya-opera-en-276-sedes-atendiendo-a-mas-de-9-mil-estudiantes",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "SEP",
+   "programa": "Boletín 438. Avanza Bachillerato Naciona",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "registro"
+   ]
+  },
+  {
    "id": "mas-viviendas-bienestar-son-entregadas-en-nuevo-leon-sedatu-",
    "agregado": "2026-12-18",
    "titulo": "Más Viviendas Bienestar son entregadas en Nuevo León, Sedatu e Infonavit benefician a 253 familias de Pesquería",
@@ -371,46 +417,6 @@
     "novedad",
     "quien",
     "monto"
-   ]
-  },
-  {
-   "id": "ejecutivo-federal-propone-declarar-2027-ano-de-gertrudis-boc",
-   "agregado": "2026-12-18",
-   "titulo": "Ejecutivo federal propone declarar 2027, Año de Gertrudis Bocanegra, Heroína de Pátzcuaro",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "17 dic 2026",
-   "dato": "La legalidad, veracidad y la calidad de la información es estricta responsabilidad de la dependencia, entidad o empresa productiva del Estado que la proporcionó en virtud de sus atribuciones y/o facultades normativas. Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/presidencia/prensa/ejecutivo-federal-propone-declarar-2027-ano-de-gertrudis-bocanegra-heroina-de-patzcuaro",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Presidencia",
-   "programa": "Becas Benito Juárez",
-   "angs_disp": [
-    "novedad",
-    "quien"
-   ]
-  },
-  {
-   "id": "boletin-432-sep-destaca-a-gloria-rios-como-pionera-del-rock-",
-   "agregado": "2026-12-18",
-   "titulo": "Boletín 432. SEP destaca a Gloria Ríos como pionera del rock and roll en español en México, en participación 104 de Mujeres en la Historia",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "17 dic 2026",
-   "dato": "En su participación número 104 del año en la sección “Mujeres en la Historia”, de la “Conferencia del Pueblo”, encabezada por la Presidenta Claudia Sheinbaum Pardo, la subsecretaria de Educación Básica de la Secretaría de Educación Pública (SEP), Noemí Juárez Pérez, recordó uno de los pasajes de la historia musical del país: los… Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/sep/prensa/boletin-432-sep-destaca-a-gloria-rios-como-pionera-del-rock-and-roll-en-espanol-en-mexico-en-participacion-104-de-mujeres-en-la-historia",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "SEP",
-   "programa": "Boletín 432. SEP destaca a Gloria Ríos c",
-   "angs_disp": [
-    "novedad",
-    "quien"
    ]
   }
  ],
@@ -478,22 +484,6 @@
     "novedad"
    ]
   },
-  "boletin-429-inicia-dispersion-de-la-beca-rita-cetina-para-5-": {
-   "claves": [
-    "dispersion",
-    "beca",
-    "rita",
-    "cetina",
-    "estudiantes"
-   ],
-   "angs": [
-    "pago",
-    "consulta",
-    "problemas",
-    "quien",
-    "monto"
-   ]
-  },
   "presenta-sedatu-avances-en-politica-de-vivienda-12-millones-": {
    "claves": [
     "sedatu",
@@ -536,6 +526,24 @@
     "monto"
    ]
   },
+  "boletin-437-la-sep-cierra-2026-con-mas-becas-escuelas-dignas": {
+   "claves": [
+    "cierra",
+    "2026",
+    "becas",
+    "escuelas",
+    "dignas"
+   ],
+   "angs": [
+    "registro",
+    "requisitos",
+    "quien",
+    "problemas",
+    "monto",
+    "novedad",
+    "consulta"
+   ]
+  },
   "mexico-se-suma-a-la-coalicion-internacional-para-poner-fin-a": {
    "claves": [
     "suma",
@@ -551,37 +559,6 @@
     "consulta"
    ]
   },
-  "boletin-430-entrega-sep-computadoras-a-estudiantes-de-la-sec": {
-   "claves": [
-    "entrega",
-    "computadoras",
-    "estudiantes",
-    "secundaria",
-    "general"
-   ],
-   "angs": [
-    "quien",
-    "requisitos",
-    "novedad",
-    "consulta",
-    "registro",
-    "monto"
-   ]
-  },
-  "entre-trazos-serigrafia-y-memoria-historica-premian-a-ninas-": {
-   "claves": [
-    "trazos",
-    "serigrafia",
-    "memoria",
-    "historica",
-    "premian"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "registro"
-   ]
-  },
   "celebra-sedatu-firma-de-convenio-para-que-infonavit-construy": {
    "claves": [
     "celebra",
@@ -594,6 +571,67 @@
     "novedad",
     "quien",
     "monto"
+   ]
+  },
+  "presidenta-inaugura-hospital-regional-docente-del-imss-biene": {
+   "claves": [
+    "presidenta",
+    "inaugura",
+    "hospital",
+    "regional",
+    "docente"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "pago",
+    "registro",
+    "monto",
+    "consulta"
+   ]
+  },
+  "boletin-438-avanza-bachillerato-nacional-margarita-maza-haci": {
+   "claves": [
+    "avanza",
+    "bachillerato",
+    "margarita",
+    "maza",
+    "hacia"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "registro"
+   ]
+  },
+  "secretaria-de-las-mujeres-realiza-visitas-de-seguimiento-en-": {
+   "claves": [
+    "mujeres",
+    "visitas",
+    "seguimiento",
+    "centros",
+    "libre"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "consulta"
+   ]
+  },
+  "profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinald": {
+   "claves": [
+    "profedet",
+    "llama",
+    "trabajadores",
+    "reclamar",
+    "pago"
+   ],
+   "angs": [
+    "pago",
+    "consulta",
+    "problemas",
+    "quien",
+    "requisitos"
    ]
   },
   "boletin-435-fortalece-sep-infraestructura-educativa-en-san-q": {
@@ -653,37 +691,16 @@
     "pago",
     "consulta"
    ]
-  },
-  "ejecutivo-federal-propone-declarar-2027-ano-de-gertrudis-boc": {
-   "claves": [
-    "ejecutivo",
-    "federal",
-    "propone",
-    "declarar",
-    "2027"
-   ],
-   "angs": [
-    "novedad",
-    "quien"
-   ]
-  },
-  "boletin-432-sep-destaca-a-gloria-rios-como-pionera-del-rock-": {
-   "claves": [
-    "destaca",
-    "gloria",
-    "rios",
-    "pionera",
-    "rock"
-   ],
-   "angs": [
-    "novedad",
-    "quien"
-   ]
   }
  },
  "fuentes": [
   {
-   "n": "SEP",
+   "n": "Becas Benito Juárez",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -698,6 +715,11 @@
    "n_items": 9
   },
   {
+   "n": "SEP",
+   "ok": true,
+   "n_items": 9
+  },
+  {
    "n": "CONAVI",
    "ok": true,
    "n_items": 9
@@ -708,23 +730,13 @@
    "n_items": 9
   },
   {
-   "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Bienestar",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Sedatu",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-21T01:47:17.621Z",
+ "generado": "2026-12-22T00:40:11.359Z",
  "duracion_s": 1,
- "run": "50709729017",
+ "run": "50937195404",
  "quien": "Neidy"
 }
