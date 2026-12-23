@@ -1,5 +1,5 @@
 {
- "corte": "lunes, 21 de diciembre de 2026, 6:40 p.m. CDMX",
+ "corte": "miércoles, 23 de diciembre de 2026, 5:33 a.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -10,15 +10,15 @@
   },
   {
    "n": 2,
-   "t": "Calendario de pagos – bimestre noviembre - diciembre de la Beca Universal “Rita Cetina” de Educación Básica",
-   "p": "Beca Rita Cetina. Ángulo: Cómo saber si ya te depositaron o en qué va tu trámite.",
+   "t": "Protege tu Tarjeta Bienestar y NIP para evitar fraudes",
+   "p": "Pensión Discapacidad. Ángulo: Cómo saber si ya te depositaron o en qué va tu trámite.",
    "ang": "consulta"
   },
   {
    "n": 3,
-   "t": "Presidenta entrega 228 viviendas de Conavi en Los Cabos, Baja California Sur, cuna del programa de Vivienda para el Bienestar",
-   "p": "Vivienda Bienestar. Ángulo: Quién recibe este apoyo.",
-   "ang": "quien"
+   "t": "Calendario de pagos – bimestre noviembre - diciembre de la Beca Universal “Rita Cetina” de Educación Básica",
+   "p": "Beca Rita Cetina. Ángulo: Qué hacer si no te llegó o hay un error.",
+   "ang": "problemas"
   }
  ],
  "items": [
@@ -43,6 +43,28 @@
     "problemas",
     "quien",
     "novedad"
+   ]
+  },
+  {
+   "id": "protege-tu-tarjeta-bienestar-y-nip-para-evitar-fraudes",
+   "agregado": "2026-12-23",
+   "titulo": "Protege tu Tarjeta Bienestar y NIP para evitar fraudes",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "confirmado",
+   "tipo": "Pago",
+   "fecha": "22 dic 2026",
+   "dato": "La secretaria de Bienestar, Leticia Ramírez Amaya, exhortó a las y los beneficiarios y derechohabientes de los Programas de Bienestar a proteger su Tarjeta Bienestar, no entregarla a terceros y evitar compartir su número de identificación personal (NIP) con nadie, a fin de prevenir fraudes y mal uso de sus recursos. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/bienestar/prensa/protege-tu-tarjeta-bienestar-y-nip-para-evitar-fraudes",
+   "url2": "",
+   "angulo": "Ángulo sugerido: fechas de pago.",
+   "fuente": "Bienestar",
+   "programa": "Pensión Discapacidad",
+   "angs_disp": [
+    "pago",
+    "consulta",
+    "problemas",
+    "quien"
    ]
   },
   {
@@ -161,48 +183,23 @@
    ]
   },
   {
-   "id": "entregan-sedatu-bienestar-y-conavi-304-apoyos-de-mejoramient",
-   "agregado": "2026-12-18",
-   "titulo": "Entregan Sedatu, Bienestar y Conavi 304 apoyos de mejoramiento de vivienda en Atzacoaloya, Guerrero",
-   "alcance": "Nacional",
-   "lugar": "Menciona: guerrero",
-   "estado": "confirmado",
-   "tipo": "Entrega",
-   "fecha": "25 nov 2026",
-   "dato": "Estos apoyos se entregan a través de Tarjetas Bienestar para realizar mejoras en viviendas, en coordinación con la Secretaría de Bienestar Montos que dice el comunicado: 40 mil pesos.",
-   "url": "https://www.gob.mx/sedatu/prensa/entregan-sedatu-bienestar-y-conavi-304-apoyos-de-mejoramiento-de-vivienda-en-atzacoaloya-guerrero",
-   "url2": "",
-   "angulo": "Ángulo sugerido: quién califica.",
-   "fuente": "Sedatu",
-   "programa": "Mejoramiento de Vivienda",
-   "angs_disp": [
-    "quien",
-    "requisitos",
-    "novedad",
-    "consulta",
-    "monto"
-   ]
-  },
-  {
-   "id": "boletin-433-mario-delgado-anuncia-receso-escolar-de-invierno",
-   "agregado": "2026-12-19",
-   "titulo": "Boletín 433. Mario Delgado anuncia receso escolar de invierno para más de 34 millones de estudiantes y 2.1 millones de docentes",
+   "id": "operativo-especial-de-invierno-2026-brinda-apoyo-a-paisanas-",
+   "agregado": "2026-12-23",
+   "titulo": "Operativo Especial de Invierno 2026 brinda apoyo a paisanas y paisanos que visitan a sus familias en las fiestas decembrinas: presidenta",
    "alcance": "Nacional",
    "lugar": "",
    "estado": "porconfirmar",
    "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "18 dic 2026",
-   "dato": "● El periodo vacacional iniciará el 21 de diciembre y concluirá el 6 de enero de 2027; las actividades escolares se reanudarán el 7 de enero, destacó ● Invitó a aprovechar estos días para jugar, realizar actividades recreativas y compartir tiempo de calidad, privilegiando la convivencia sin el uso de teléfonos celulares El secretario de Educación Pública, Mario Delgado Carrillo, informó que este viernes 18 de diciembre concluyen las actividades escolares de 2026 para más de 34 millones de estudiantes y 2.1 millones de maestros y maestros de educación básica, media superior y superior, en un total de 263 mil 530 escuelas, quienes disfrutarán de… Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/sep/prensa/boletin-433-mario-delgado-anuncia-receso-escolar-de-invierno-para-mas-de-34-millones-de-estudiantes-y-2-1-millones-de-docentes",
+   "fecha": "22 dic 2026",
+   "dato": "En el marco de las fiestas decembrinas, la Presidenta de México, Claudia Sheinbaum Pardo, destacó que el Operativo Especial de Invierno 2026 del Programa “Heroínas y Héroes Paisanos” —el cual inició el 25 de noviembre de 2026 y concluirá el 8 de enero de 2027— brinda apoyo a las y los mexicanos que regresan al país, con el… El comisionado del Instituto Nacional de Migración, Sergio Salomón Céspedes Peregrina, señaló que el Operativo Especial de Invierno 2026 del Programa “Heroínas y Héroes Paisanos” cuenta con un despliegue nacional de más de 40 dependencias, 275 módulos instalados, 233 observadores de la sociedad civil y 426 del programa Jóvenes… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/presidencia/prensa/operativo-especial-de-invierno-2026-brinda-apoyo-a-paisanas-y-paisanos-que-visitan-a-sus-familias-en-las-fiestas-decembrinas-presidenta",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "SEP",
-   "programa": "Becas",
+   "fuente": "Presidencia",
+   "programa": "Jóvenes Construyendo el Futuro",
    "angs_disp": [
     "novedad",
-    "quien",
-    "pago",
-    "consulta"
+    "quien"
    ]
   },
   {
@@ -226,24 +223,24 @@
    ]
   },
   {
-   "id": "presenta-secretaria-de-las-mujeres-diagnostico-cuidados-en-e",
-   "agregado": "2026-12-19",
-   "titulo": "Presenta Secretaría de las Mujeres diagnóstico “Cuidados en el territorio” realizado con las 32 entidades federativas",
+   "id": "avanza-la-revision-del-proyecto-de-programa-de-ordenacion-de",
+   "agregado": "2026-12-23",
+   "titulo": "Avanza la revisión del proyecto de Programa de Ordenación de la Zona Metropolitana del Valle de México, que continúa en construcción",
    "alcance": "Nacional",
    "lugar": "",
    "estado": "porconfirmar",
    "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "18 dic 2026",
-   "dato": "La Secretaría de las Mujeres presentó el diagnóstico “Cuidados en el Territorio”, elaborado con la participación de las 32 entidades federativas que integran la Comisión para la Transformación Humanista de los Cuidados. La presentación estuvo a cargo de la subsecretaria de Igualdad Sustantiva, María Elvira Concheiro Bórquez, y… Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/presenta-secretaria-de-las-mujeres-diagnostico-cuidados-en-el-territorio-realizado-con-las-32-entidades-federativas",
+   "fecha": "22 dic 2026",
+   "dato": "⁠Se retiran las propuestas sobre impuesto predial y predios baldíos y subutilizados; el proyecto no crea ni modifica impuestos Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/sedatu/prensa/avanza-la-revision-del-proyecto-de-programa-de-ordenacion-de-la-zona-metropolitana-del-valle-de-mexico-que-continua-en-construccion-443819",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres",
-   "programa": "Pensión Discapacidad",
+   "fuente": "Sedatu",
+   "programa": "Avanza la revisión del proyecto de Progr",
    "angs_disp": [
     "novedad",
     "quien",
-    "pago",
+    "requisitos",
     "consulta"
    ]
   },
@@ -336,27 +333,6 @@
    ]
   },
   {
-   "id": "mas-de-400-mujeres-participan-en-encuentro-estatal-de-lidera",
-   "agregado": "2026-12-20",
-   "titulo": "Más de 400 mujeres participan en Encuentro Estatal de Liderazgos Comunitarios de Chiapas",
-   "alcance": "Nacional",
-   "lugar": "Menciona: chiapas",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "19 dic 2026",
-   "dato": "Con la participación de más de 400 mujeres provenientes de los 124 municipios de Chiapas, se llevó a cabo la entrega de reconocimientos a Tejedoras de la Patria y se realizó el Encuentro Estatal de Liderazgos Comunitarios, un espacio para visibilizar la contribución de las mujeres que, desde sus comunidades, impulsan la… Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/mas-de-400-mujeres-participan-en-encuentro-estatal-de-liderazgos-comunitarios-de-chiapas",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres",
-   "programa": "Más de 400 mujeres participan en Encuent",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "problemas"
-   ]
-  },
-  {
    "id": "boletin-438-avanza-bachillerato-nacional-margarita-maza-haci",
    "agregado": "2026-12-22",
    "titulo": "Boletín 438. Avanza Bachillerato Nacional Margarita Maza hacia su consolidación; ya opera en 276 sedes atendiendo a más de 9 mil estudiantes",
@@ -375,6 +351,26 @@
     "novedad",
     "quien",
     "registro"
+   ]
+  },
+  {
+   "id": "posicionamiento-secretaria-de-las-mujeres-justicia-para-las-",
+   "agregado": "2026-12-23",
+   "titulo": "Posicionamiento | Secretaría de las Mujeres: Justicia para las víctimas de violencia sexual infantil",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "21 dic 2026",
+   "dato": "Ante los testimonios dados a conocer por tres mujeres sobre la violencia sexual que presuntamente vivieron durante su infancia y adolescencia, la Secretaría de las Mujeres expresa su solidaridad con ellas y reconoce la importancia de que hayan decidido alzar la voz. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/posicionamiento-secretaria-de-las-mujeres-justicia-para-las-victimas-de-violencia-sexual-infantil",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Mujeres",
+   "programa": "Posicionamiento | Secretaría de las Muje",
+   "angs_disp": [
+    "novedad",
+    "quien"
    ]
   },
   {
@@ -452,22 +448,6 @@
     "consulta"
    ]
   },
-  "entregan-sedatu-bienestar-y-conavi-304-apoyos-de-mejoramient": {
-   "claves": [
-    "entregan",
-    "sedatu",
-    "bienestar",
-    "conavi",
-    "apoyos"
-   ],
-   "angs": [
-    "quien",
-    "requisitos",
-    "novedad",
-    "consulta",
-    "monto"
-   ]
-  },
   "calendario-de-pagos-bimestre-noviembre-diciembre-de-la-beca-": {
    "claves": [
     "calendario",
@@ -526,6 +506,21 @@
     "monto"
    ]
   },
+  "protege-tu-tarjeta-bienestar-y-nip-para-evitar-fraudes": {
+   "claves": [
+    "protege",
+    "tarjeta",
+    "bienestar",
+    "evitar",
+    "fraudes"
+   ],
+   "angs": [
+    "pago",
+    "consulta",
+    "problemas",
+    "quien"
+   ]
+  },
   "boletin-437-la-sep-cierra-2026-con-mas-becas-escuelas-dignas": {
    "claves": [
     "cierra",
@@ -573,6 +568,34 @@
     "monto"
    ]
   },
+  "operativo-especial-de-invierno-2026-brinda-apoyo-a-paisanas-": {
+   "claves": [
+    "operativo",
+    "especial",
+    "invierno",
+    "2026",
+    "brinda"
+   ],
+   "angs": [
+    "novedad",
+    "quien"
+   ]
+  },
+  "avanza-la-revision-del-proyecto-de-programa-de-ordenacion-de": {
+   "claves": [
+    "avanza",
+    "revision",
+    "proyecto",
+    "programa",
+    "ordenacion"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "requisitos",
+    "consulta"
+   ]
+  },
   "presidenta-inaugura-hospital-regional-docente-del-imss-biene": {
    "claves": [
     "presidenta",
@@ -602,6 +625,19 @@
     "novedad",
     "quien",
     "registro"
+   ]
+  },
+  "posicionamiento-secretaria-de-las-mujeres-justicia-para-las-": {
+   "claves": [
+    "posicionamiento",
+    "mujeres",
+    "justicia",
+    "victimas",
+    "violencia"
+   ],
+   "angs": [
+    "novedad",
+    "quien"
    ]
   },
   "secretaria-de-las-mujeres-realiza-visitas-de-seguimiento-en-": {
@@ -647,65 +683,11 @@
     "quien",
     "registro"
    ]
-  },
-  "mas-de-400-mujeres-participan-en-encuentro-estatal-de-lidera": {
-   "claves": [
-    "mujeres",
-    "participan",
-    "encuentro",
-    "estatal",
-    "liderazgos"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "problemas"
-   ]
-  },
-  "boletin-433-mario-delgado-anuncia-receso-escolar-de-invierno": {
-   "claves": [
-    "mario",
-    "delgado",
-    "receso",
-    "escolar",
-    "invierno"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "pago",
-    "consulta"
-   ]
-  },
-  "presenta-secretaria-de-las-mujeres-diagnostico-cuidados-en-e": {
-   "claves": [
-    "mujeres",
-    "diagnostico",
-    "cuidados",
-    "territorio",
-    "realizado"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "pago",
-    "consulta"
-   ]
   }
  },
  "fuentes": [
   {
-   "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Bienestar",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Mujeres",
    "ok": true,
    "n_items": 9
   },
@@ -715,7 +697,7 @@
    "n_items": 9
   },
   {
-   "n": "SEP",
+   "n": "Becas Benito Juárez",
    "ok": true,
    "n_items": 9
   },
@@ -725,7 +707,17 @@
    "n_items": 9
   },
   {
+   "n": "SEP",
+   "ok": true,
+   "n_items": 9
+  },
+  {
    "n": "STPS",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Mujeres",
    "ok": true,
    "n_items": 9
   },
@@ -735,8 +727,8 @@
    "n_items": 9
   }
  ],
- "generado": "2026-12-22T00:40:11.359Z",
+ "generado": "2026-12-23T11:33:53.439Z",
  "duracion_s": 1,
- "run": "50937195404",
+ "run": "51321965622",
  "quien": "Neidy"
 }
