@@ -1,5 +1,5 @@
 {
- "corte": "miércoles, 23 de diciembre de 2026, 5:33 a.m. CDMX",
+ "corte": "miércoles, 23 de diciembre de 2026, 6:24 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -113,6 +113,29 @@
    ]
   },
   {
+   "id": "bienestar-envia-buenos-deseos-a-derechohabientes-y-beneficia",
+   "agregado": "2026-12-24",
+   "titulo": "Bienestar envía buenos deseos a derechohabientes y beneficiarios de las pensiones y programas: Leticia Ramírez",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "confirmado",
+   "tipo": "Registro / convocatoria",
+   "fecha": "23 dic 2026",
+   "dato": "En el segundo piso de la Cuarta Transformación los recursos públicos son sagrados y regresan al pueblo en Programas de Bienestar, señaló la secretaria de Bienestar, Leticia Ramírez Amaya, al enviar sus mejores deseos para esta Navidad y un próspero Año Nuevo a las y los derechohabientes y beneficiarios adultos mayores, mujeres,… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/bienestar/prensa/bienestar-envia-buenos-deseos-a-derechohabientes-y-beneficiarios-de-las-pensiones-y-programas-leticia-ramirez",
+   "url2": "",
+   "angulo": "Ángulo sugerido: cómo registrarse.",
+   "fuente": "Bienestar",
+   "programa": "Pensiones Bienestar",
+   "angs_disp": [
+    "registro",
+    "requisitos",
+    "quien",
+    "problemas",
+    "novedad"
+   ]
+  },
+  {
    "id": "boletin-437-la-sep-cierra-2026-con-mas-becas-escuelas-dignas",
    "agregado": "2026-12-22",
    "titulo": "Boletín 437. La SEP cierra 2026 con más becas, escuelas dignas y nuevos espacios educativos para millones de estudiantes: Mario Delgado",
@@ -160,26 +183,69 @@
    ]
   },
   {
-   "id": "profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinald",
-   "agregado": "2026-12-22",
-   "titulo": "PROFEDET llama a trabajadores a reclamar el pago de aguinaldo 2026; venció el plazo legal para recibirlo",
+   "id": "presidenta-entrega-mil-112-escrituras-titulos-agrarios-y-fin",
+   "agregado": "2026-12-24",
+   "titulo": "Presidenta entrega mil 112 escrituras, títulos agrarios y finiquitos de créditos en la CDMX, como parte de Vivienda para el Bienestar",
+   "alcance": "Nacional",
+   "lugar": "Menciona: cdmx",
+   "estado": "descartado",
+   "tipo": "Fuera de las reglas (créditos, INSUS)",
+   "fecha": "23 dic 2026",
+   "dato": "Como parte del programa de Vivienda para el Bienestar, la Presidenta Claudia Sheinbaum Pardo entregó mil 112 documentos que dan certeza jurídica a la propiedad de las y los habitantes de la alcaldía Gustavo A. Madero y de la Ciudad de México, con lo que se da cumplimiento al compromiso que realizó desde que era Jefa de Gobierno… La secretaria de Desarrollo Agrario, Territorial y Urbano, Edna Elena Vega Rangel, puntualizó que este día se entregaron mil 112 documentos que brindan certeza jurídica a la propiedad, de los cuales 500 son escrituras del Instituto Nacional del Suelo Sustentable (Insus), 135 del Registro Agrario Nacional (RAN) y 477 constancias… Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/presidencia/prensa/presidenta-entrega-mil-112-escrituras-titulos-agrarios-y-finiquitos-de-creditos-en-la-cdmx-como-parte-de-vivienda-para-el-bienestar",
+   "url2": "",
+   "angulo": "No publicar.",
+   "fuente": "Presidencia",
+   "programa": "Vivienda Bienestar",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "registro",
+    "requisitos"
+   ]
+  },
+  {
+   "id": "logra-vivienda-bienestar-contratar-852-mil-viviendas-y-entre",
+   "agregado": "2026-12-24",
+   "titulo": "Logra Vivienda Bienestar contratar 852 mil viviendas y entregar 5.2 millones de mejoras crediticias en 2026",
    "alcance": "Nacional",
    "lugar": "",
-   "estado": "confirmado",
-   "tipo": "Pago",
-   "fecha": "21 dic 2026",
-   "dato": "● La Ley Federal del Trabajo establece que esta prestación debe pagarse antes del 20 de diciembre y equivale, como mínimo, a 15 días de salario. Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/stps/prensa/profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinaldo-2026-vencio-el-plazo-legal-para-recibirlo",
+   "estado": "descartado",
+   "tipo": "Fuera de las reglas (INFONAVIT, FOVISSSTE, créditos)",
+   "fecha": "23 dic 2026",
+   "dato": "Se han otorgado 809 mil 397 apoyos y créditos para mejoramiento de vivienda y 434 mil escrituras para brindar certeza jurídica Además, la funcionaria federal reportó que se entregaron 434 mil 803 escrituras a través del Fovissste, el Infonavit y el Registro Agrario Nacional, acciones con las que las familias aseguran la tenencia legal de la propiedad para las familias beneficiarias y se les otorga certeza patrimonial. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/sedatu/prensa/logra-vivienda-bienestar-contratar-852-mil-viviendas-y-entregar-5-2-millones-de-mejoras-crediticias-en-2026",
    "url2": "",
-   "angulo": "Ángulo sugerido: fechas de pago.",
-   "fuente": "STPS",
-   "programa": "PROFEDET llama a trabajadores a reclamar",
+   "angulo": "No publicar.",
+   "fuente": "Sedatu",
+   "programa": "Vivienda Bienestar",
    "angs_disp": [
-    "pago",
-    "consulta",
-    "problemas",
+    "novedad",
     "quien",
-    "requisitos"
+    "pago",
+    "registro"
+   ]
+  },
+  {
+   "id": "entregan-sedatu-e-infonavit-208-viviendas-a-familias-chiapan",
+   "agregado": "2026-12-24",
+   "titulo": "Entregan Sedatu e Infonavit 208 viviendas a familias chiapanecas en Palenque",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "descartado",
+   "tipo": "Fuera de las reglas (INFONAVIT)",
+   "fecha": "23 dic 2026",
+   "dato": "Se cuenta con un avance del 53.5 por ciento de la meta sexenal en viviendas contratadas Montos que dice el comunicado: 42 mil millones de pesos.",
+   "url": "https://www.gob.mx/sedatu/prensa/entregan-sedatu-e-infonavit-208-viviendas-a-familias-chiapanecas-en-palenque",
+   "url2": "",
+   "angulo": "No publicar.",
+   "fuente": "Sedatu",
+   "programa": "Vivienda Bienestar",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "registro",
+    "monto"
    ]
   },
   {
@@ -220,6 +286,27 @@
    "angs_disp": [
     "novedad",
     "quien"
+   ]
+  },
+  {
+   "id": "boletin-442-con-la-escuela-es-nuestra-sep-rehabilito-a-mas-d",
+   "agregado": "2026-12-24",
+   "titulo": "Boletín 442. Con La Escuela es Nuestra, SEP rehabilitó a más de 73 mil planteles en 2026, en beneficio de 8.8 millones de estudiantes",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "23 dic 2026",
+   "dato": "● El titular de la SEP comentó que el apoyo durante este año a las escuelas fue superior a los 23 mil millones de pesos Montos que dice el comunicado: 23 mil millones de pesos, 700 mil pesos, 800 mil pesos, 900 mil pesos.",
+   "url": "https://www.gob.mx/sep/prensa/boletin-442-con-la-escuela-es-nuestra-sep-rehabilito-a-mas-de-73-mil-planteles-en-2026-en-beneficio-de-8-8-millones-de-estudiantes",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "SEP",
+   "programa": "Boletín 442. Con La Escuela es Nuestra, ",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "monto"
    ]
   },
   {
@@ -267,110 +354,25 @@
    ]
   },
   {
-   "id": "presidenta-inaugura-hospital-regional-docente-del-imss-biene",
-   "agregado": "2026-12-22",
-   "titulo": "Presidenta inaugura Hospital Regional Docente del IMSS Bienestar de Tepic, Nayarit, con el mejor sistema de atención en el país",
+   "id": "exhorta-secretaria-de-las-mujeres-a-romper-con-la-desigualda",
+   "agregado": "2026-12-24",
+   "titulo": "Exhorta Secretaría de las Mujeres a romper con la desigualdad en los hogares y compartir los cuidados durante las fiestas decembrinas",
    "alcance": "Nacional",
-   "lugar": "Menciona: nayarit",
+   "lugar": "",
    "estado": "porconfirmar",
    "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "21 dic 2026",
-   "dato": "La Presidenta de México, Claudia Sheinbaum Pardo, inauguró el Hospital Regional Docente del IMSS Bienestar en Tepic, Nayarit , el cual tendrá el mejor sistema de atención en todo el país; contará con el tomógrafo y el equipo de resonancia magnética más avanzados en territorio nacional, así como la mejor tecnología de hemodinamia… Montos que dice el comunicado: 10 mil millones de pesos.",
-   "url": "https://www.gob.mx/presidencia/prensa/presidenta-inaugura-hospital-regional-docente-del-imss-bienestar-de-tepic-nayarit-con-el-mejor-sistema-de-atencion-en-el-pais",
+   "fecha": "23 dic 2026",
+   "dato": "En el marco de las fiestas decembrinas, la Secretaría de las Mujeres hace un llamado a romper con los roles y estereotipos de género que perpetúan la distribución desigual de las tareas domésticas y de cuidados, así como a promover la participación corresponsable de los hombres en las actividades que hacen posibles las… Montos que dice el comunicado: 468 mil millones de pesos.",
+   "url": "https://www.gob.mx/mujeres/prensa/exhorta-secretaria-de-las-mujeres-a-romper-con-la-desigualdad-en-los-hogares-y-compartir-los-cuidados-durante-las-fiestas-decembrinas",
    "url2": "",
    "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Presidencia",
-   "programa": "Presidenta inaugura Hospital Regional Do",
+   "fuente": "Mujeres",
+   "programa": "Pensión Discapacidad",
    "angs_disp": [
     "novedad",
     "quien",
-    "pago",
-    "registro",
     "monto",
     "consulta"
-   ]
-  },
-  {
-   "id": "secretaria-de-las-mujeres-realiza-visitas-de-seguimiento-en-",
-   "agregado": "2026-12-22",
-   "titulo": "Secretaría de las Mujeres realiza visitas de seguimiento en Centros LIBRE de todo el país",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "21 dic 2026",
-   "dato": "La Secretaría de las Mujeres, encabezada por Laura Itzel Castillo Juárez, lleva a cabo una serie de visitas de seguimiento y supervisión para verificar la adecuada instalación, equipamiento y operación de los Centros LIBRE (Libertad, Igualdad, Bienestar, Redes comunitarias y Emancipación) en todo el país, en cumplimiento con los… Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/secretaria-de-las-mujeres-realiza-visitas-de-seguimiento-en-centros-libre-de-todo-el-pais",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres",
-   "programa": "Secretaría de las Mujeres realiza visita",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "consulta"
-   ]
-  },
-  {
-   "id": "boletin-435-fortalece-sep-infraestructura-educativa-en-san-q",
-   "agregado": "2026-12-20",
-   "titulo": "Boletín 435. Fortalece SEP infraestructura educativa en San Quintín con nuevos apoyos, preparatorias y transporte gratuito: Mario Delgado",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "19 dic 2026",
-   "dato": "● La Escuela es Nuestra otorgará un segundo apoyo a 170 planteles; seis rutas de transporte gratuito benefician a más de 6 mil estudiantes de 13 preparatorias Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/sep/prensa/boletin-435-fortalece-sep-infraestructura-educativa-en-san-quintin-con-nuevos-apoyos-preparatorias-y-transporte-gratuito-mario-delgado",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "SEP",
-   "programa": "Boletín 435. Fortalece SEP infraestructu",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "registro"
-   ]
-  },
-  {
-   "id": "boletin-438-avanza-bachillerato-nacional-margarita-maza-haci",
-   "agregado": "2026-12-22",
-   "titulo": "Boletín 438. Avanza Bachillerato Nacional Margarita Maza hacia su consolidación; ya opera en 276 sedes atendiendo a más de 9 mil estudiantes",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "21 dic 2026",
-   "dato": "El Bachillerato Nacional Margarita Maza (BNMM), iniciativa de la presidenta Claudia Sheinbaum Pardo, avanza hacia su consolidación. Muestra de ello es que, en 2026, ya operan 276 sedes: 184 urbanas y 92 rurales, de las 360 previstas, informó el secretario de Educación Pública, Mario Delgado Carrillo. Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/sep/prensa/boletin-438-avanza-el-bachillerato-nacional-margarita-maza-hacia-su-consolidacion-ya-opera-en-276-sedes-atendiendo-a-mas-de-9-mil-estudiantes",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "SEP",
-   "programa": "Boletín 438. Avanza Bachillerato Naciona",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "registro"
-   ]
-  },
-  {
-   "id": "posicionamiento-secretaria-de-las-mujeres-justicia-para-las-",
-   "agregado": "2026-12-23",
-   "titulo": "Posicionamiento | Secretaría de las Mujeres: Justicia para las víctimas de violencia sexual infantil",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "21 dic 2026",
-   "dato": "Ante los testimonios dados a conocer por tres mujeres sobre la violencia sexual que presuntamente vivieron durante su infancia y adolescencia, la Secretaría de las Mujeres expresa su solidaridad con ellas y reconoce la importancia de que hayan decidido alzar la voz. Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/mujeres/prensa/posicionamiento-secretaria-de-las-mujeres-justicia-para-las-victimas-de-violencia-sexual-infantil",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Mujeres",
-   "programa": "Posicionamiento | Secretaría de las Muje",
-   "angs_disp": [
-    "novedad",
-    "quien"
    ]
   },
   {
@@ -433,6 +435,22 @@
     "novedad"
    ]
   },
+  "bienestar-envia-buenos-deseos-a-derechohabientes-y-beneficia": {
+   "claves": [
+    "bienestar",
+    "envia",
+    "buenos",
+    "deseos",
+    "derechohabientes"
+   ],
+   "angs": [
+    "registro",
+    "requisitos",
+    "quien",
+    "problemas",
+    "novedad"
+   ]
+  },
   "presidenta-entrega-228-viviendas-de-conavi-en-los-cabos-baja": {
    "claves": [
     "presidenta",
@@ -462,6 +480,36 @@
     "problemas",
     "quien",
     "novedad"
+   ]
+  },
+  "presidenta-entrega-mil-112-escrituras-titulos-agrarios-y-fin": {
+   "claves": [
+    "presidenta",
+    "entrega",
+    "escrituras",
+    "titulos",
+    "agrarios"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "registro",
+    "requisitos"
+   ]
+  },
+  "logra-vivienda-bienestar-contratar-852-mil-viviendas-y-entre": {
+   "claves": [
+    "logra",
+    "vivienda",
+    "bienestar",
+    "contratar",
+    "viviendas"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "pago",
+    "registro"
    ]
   },
   "presenta-sedatu-avances-en-politica-de-vivienda-12-millones-": {
@@ -503,6 +551,36 @@
    "angs": [
     "novedad",
     "quien",
+    "monto"
+   ]
+  },
+  "exhorta-secretaria-de-las-mujeres-a-romper-con-la-desigualda": {
+   "claves": [
+    "exhorta",
+    "mujeres",
+    "romper",
+    "desigualdad",
+    "hogares"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "monto",
+    "consulta"
+   ]
+  },
+  "entregan-sedatu-e-infonavit-208-viviendas-a-familias-chiapan": {
+   "claves": [
+    "entregan",
+    "sedatu",
+    "infonavit",
+    "viviendas",
+    "chiapanecas"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "registro",
     "monto"
    ]
   },
@@ -568,6 +646,20 @@
     "monto"
    ]
   },
+  "boletin-442-con-la-escuela-es-nuestra-sep-rehabilito-a-mas-d": {
+   "claves": [
+    "escuela",
+    "nuestra",
+    "rehabilito",
+    "planteles",
+    "2026"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "monto"
+   ]
+  },
   "operativo-especial-de-invierno-2026-brinda-apoyo-a-paisanas-": {
    "claves": [
     "operativo",
@@ -595,102 +687,9 @@
     "requisitos",
     "consulta"
    ]
-  },
-  "presidenta-inaugura-hospital-regional-docente-del-imss-biene": {
-   "claves": [
-    "presidenta",
-    "inaugura",
-    "hospital",
-    "regional",
-    "docente"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "pago",
-    "registro",
-    "monto",
-    "consulta"
-   ]
-  },
-  "boletin-438-avanza-bachillerato-nacional-margarita-maza-haci": {
-   "claves": [
-    "avanza",
-    "bachillerato",
-    "margarita",
-    "maza",
-    "hacia"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "registro"
-   ]
-  },
-  "posicionamiento-secretaria-de-las-mujeres-justicia-para-las-": {
-   "claves": [
-    "posicionamiento",
-    "mujeres",
-    "justicia",
-    "victimas",
-    "violencia"
-   ],
-   "angs": [
-    "novedad",
-    "quien"
-   ]
-  },
-  "secretaria-de-las-mujeres-realiza-visitas-de-seguimiento-en-": {
-   "claves": [
-    "mujeres",
-    "visitas",
-    "seguimiento",
-    "centros",
-    "libre"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "consulta"
-   ]
-  },
-  "profedet-llama-a-trabajadores-a-reclamar-el-pago-de-aguinald": {
-   "claves": [
-    "profedet",
-    "llama",
-    "trabajadores",
-    "reclamar",
-    "pago"
-   ],
-   "angs": [
-    "pago",
-    "consulta",
-    "problemas",
-    "quien",
-    "requisitos"
-   ]
-  },
-  "boletin-435-fortalece-sep-infraestructura-educativa-en-san-q": {
-   "claves": [
-    "fortalece",
-    "infraestructura",
-    "educativa",
-    "quintin",
-    "nuevos"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "registro"
-   ]
   }
  },
  "fuentes": [
-  {
-   "n": "Bienestar",
-   "ok": true,
-   "n_items": 9
-  },
   {
    "n": "Presidencia",
    "ok": true,
@@ -698,6 +697,11 @@
   },
   {
    "n": "Becas Benito Juárez",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -712,11 +716,6 @@
    "n_items": 9
   },
   {
-   "n": "STPS",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Mujeres",
    "ok": true,
    "n_items": 9
@@ -725,10 +724,15 @@
    "n": "Sedatu",
    "ok": true,
    "n_items": 9
+  },
+  {
+   "n": "STPS",
+   "ok": true,
+   "n_items": 9
   }
  ],
- "generado": "2026-12-23T11:33:53.439Z",
+ "generado": "2026-12-24T00:24:45.777Z",
  "duracion_s": 1,
- "run": "51321965622",
+ "run": "51472648709",
  "quien": "Neidy"
 }
