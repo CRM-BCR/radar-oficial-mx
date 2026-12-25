@@ -1,5 +1,5 @@
 {
- "corte": "miércoles, 23 de diciembre de 2026, 6:24 p.m. CDMX",
+ "corte": "viernes, 25 de diciembre de 2026, 8:11 a.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -249,26 +249,6 @@
    ]
   },
   {
-   "id": "operativo-especial-de-invierno-2026-brinda-apoyo-a-paisanas-",
-   "agregado": "2026-12-23",
-   "titulo": "Operativo Especial de Invierno 2026 brinda apoyo a paisanas y paisanos que visitan a sus familias en las fiestas decembrinas: presidenta",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "22 dic 2026",
-   "dato": "En el marco de las fiestas decembrinas, la Presidenta de México, Claudia Sheinbaum Pardo, destacó que el Operativo Especial de Invierno 2026 del Programa “Heroínas y Héroes Paisanos” —el cual inició el 25 de noviembre de 2026 y concluirá el 8 de enero de 2027— brinda apoyo a las y los mexicanos que regresan al país, con el… El comisionado del Instituto Nacional de Migración, Sergio Salomón Céspedes Peregrina, señaló que el Operativo Especial de Invierno 2026 del Programa “Heroínas y Héroes Paisanos” cuenta con un despliegue nacional de más de 40 dependencias, 275 módulos instalados, 233 observadores de la sociedad civil y 426 del programa Jóvenes… Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/presidencia/prensa/operativo-especial-de-invierno-2026-brinda-apoyo-a-paisanas-y-paisanos-que-visitan-a-sus-familias-en-las-fiestas-decembrinas-presidenta",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Presidencia",
-   "programa": "Jóvenes Construyendo el Futuro",
-   "angs_disp": [
-    "novedad",
-    "quien"
-   ]
-  },
-  {
    "id": "presenta-sedatu-avances-en-politica-de-vivienda-12-millones-",
    "agregado": "2026-12-18",
    "titulo": "Presenta Sedatu avances en política de vivienda, 12 millones de familias serán beneficiadas a través del Programa de Vivienda Bienestar",
@@ -286,6 +266,50 @@
    "angs_disp": [
     "novedad",
     "quien"
+   ]
+  },
+  {
+   "id": "datos-del-banavim-fortalecen-las-politicas-publicas-para-pre",
+   "agregado": "2026-12-25",
+   "titulo": "Datos del BANAVIM fortalecen las políticas públicas para prevenir y atender las violencias contra las mujeres",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "24 dic 2026",
+   "dato": "La información registrada permite identificar patrones y contextos de violencia para fortalecer las acciones de prevención, atención y protección de las mujeres Actualmente, el Banco concentra más de 878 mil casos de violencia contra las mujeres. Estos registros permiten avanzar en la identificación de patrones, modalidades y ámbitos en los que se presentan las violencias, así como generar información que contribuya a orientar acciones institucionales de prevención y atención. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/datos-del-banavim-fortalecen-las-politicas-publicas-para-prevenir-y-atender-las-violencias-contra-las-mujeres",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Mujeres",
+   "programa": "Datos del BANAVIM fortalecen las polític",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "registro",
+    "problemas"
+   ]
+  },
+  {
+   "id": "mexico-alcanza-maximo-historico-de-61-millones-de-personas-o",
+   "agregado": "2026-12-25",
+   "titulo": "México alcanza máximo histórico de 61 millones de personas ocupadas; las mujeres impulsan el crecimiento",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "24 dic 2026",
+   "dato": "&bull; La población ocupada aumentó en 1 millón 169 mil personas respecto a noviembre de 2025 y en 296 mil respecto al mes anterior. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/stps/prensa/mexico-alcanza-maximo-historico-de-61-millones-de-personas-ocupadas-las-mujeres-impulsan-el-crecimiento",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "STPS",
+   "programa": "México alcanza máximo histórico de 61 mi",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "registro",
+    "consulta"
    ]
   },
   {
@@ -307,28 +331,6 @@
     "novedad",
     "quien",
     "monto"
-   ]
-  },
-  {
-   "id": "avanza-la-revision-del-proyecto-de-programa-de-ordenacion-de",
-   "agregado": "2026-12-23",
-   "titulo": "Avanza la revisión del proyecto de Programa de Ordenación de la Zona Metropolitana del Valle de México, que continúa en construcción",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "22 dic 2026",
-   "dato": "⁠Se retiran las propuestas sobre impuesto predial y predios baldíos y subutilizados; el proyecto no crea ni modifica impuestos Monto no publicado en el comunicado.",
-   "url": "https://www.gob.mx/sedatu/prensa/avanza-la-revision-del-proyecto-de-programa-de-ordenacion-de-la-zona-metropolitana-del-valle-de-mexico-que-continua-en-construccion-443819",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "Sedatu",
-   "programa": "Avanza la revisión del proyecto de Progr",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "requisitos",
-    "consulta"
    ]
   },
   {
@@ -646,6 +648,36 @@
     "monto"
    ]
   },
+  "datos-del-banavim-fortalecen-las-politicas-publicas-para-pre": {
+   "claves": [
+    "datos",
+    "banavim",
+    "fortalecen",
+    "politicas",
+    "publicas"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "registro",
+    "problemas"
+   ]
+  },
+  "mexico-alcanza-maximo-historico-de-61-millones-de-personas-o": {
+   "claves": [
+    "alcanza",
+    "maximo",
+    "historico",
+    "ocupadas",
+    "mujeres"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "registro",
+    "consulta"
+   ]
+  },
   "boletin-442-con-la-escuela-es-nuestra-sep-rehabilito-a-mas-d": {
    "claves": [
     "escuela",
@@ -659,49 +691,11 @@
     "quien",
     "monto"
    ]
-  },
-  "operativo-especial-de-invierno-2026-brinda-apoyo-a-paisanas-": {
-   "claves": [
-    "operativo",
-    "especial",
-    "invierno",
-    "2026",
-    "brinda"
-   ],
-   "angs": [
-    "novedad",
-    "quien"
-   ]
-  },
-  "avanza-la-revision-del-proyecto-de-programa-de-ordenacion-de": {
-   "claves": [
-    "avanza",
-    "revision",
-    "proyecto",
-    "programa",
-    "ordenacion"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "requisitos",
-    "consulta"
-   ]
   }
  },
  "fuentes": [
   {
-   "n": "Presidencia",
-   "ok": true,
-   "n_items": 9
-  },
-  {
    "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
@@ -711,12 +705,22 @@
    "n_items": 9
   },
   {
-   "n": "SEP",
+   "n": "Presidencia",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "Bienestar",
    "ok": true,
    "n_items": 9
   },
   {
    "n": "Mujeres",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "SEP",
    "ok": true,
    "n_items": 9
   },
@@ -731,8 +735,8 @@
    "n_items": 9
   }
  ],
- "generado": "2026-12-24T00:24:45.777Z",
+ "generado": "2026-12-25T14:11:23.264Z",
  "duracion_s": 1,
- "run": "51472648709",
+ "run": "51797594506",
  "quien": "Neidy"
 }
