@@ -1,5 +1,5 @@
 {
- "corte": "viernes, 25 de diciembre de 2026, 8:11 a.m. CDMX",
+ "corte": "viernes, 25 de diciembre de 2026, 4:16 p.m. CDMX",
  "alerta": "",
  "top": [
   {
@@ -249,6 +249,27 @@
    ]
   },
   {
+   "id": "cartilla-de-derechos-de-las-mujeres-fortalece-la-igualdad-en",
+   "agregado": "2026-12-25",
+   "titulo": "Cartilla de Derechos de las Mujeres fortalece la igualdad en los hogares como primer paso para su ejercicio",
+   "alcance": "Nacional",
+   "lugar": "",
+   "estado": "porconfirmar",
+   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
+   "fecha": "25 dic 2026",
+   "dato": "En estas fiestas decembrinas, la secretaria de las Mujeres, Laura Itzel Castillo, exhortó a todas y todos a llevar los contenidos de la Cartilla de Derechos de las Mujeres como una conversación necesaria en los hogares mexicanos y a sumarse para hacer de la igualdad una práctica cotidiana. Monto no publicado en el comunicado.",
+   "url": "https://www.gob.mx/mujeres/prensa/cartilla-de-derechos-de-las-mujeres-fortalece-la-igualdad-en-los-hogares-como-primer-paso-para-su-ejercicio",
+   "url2": "",
+   "angulo": "Esperar confirmación oficial antes de publicar.",
+   "fuente": "Mujeres",
+   "programa": "Vivienda Bienestar",
+   "angs_disp": [
+    "novedad",
+    "quien",
+    "consulta"
+   ]
+  },
+  {
    "id": "presenta-sedatu-avances-en-politica-de-vivienda-12-millones-",
    "agregado": "2026-12-18",
    "titulo": "Presenta Sedatu avances en política de vivienda, 12 millones de familias serán beneficiadas a través del Programa de Vivienda Bienestar",
@@ -310,27 +331,6 @@
     "quien",
     "registro",
     "consulta"
-   ]
-  },
-  {
-   "id": "boletin-442-con-la-escuela-es-nuestra-sep-rehabilito-a-mas-d",
-   "agregado": "2026-12-24",
-   "titulo": "Boletín 442. Con La Escuela es Nuestra, SEP rehabilitó a más de 73 mil planteles en 2026, en beneficio de 8.8 millones de estudiantes",
-   "alcance": "Nacional",
-   "lugar": "",
-   "estado": "porconfirmar",
-   "tipo": "Noticia oficial sin trámite, pago ni registro de apoyo",
-   "fecha": "23 dic 2026",
-   "dato": "● El titular de la SEP comentó que el apoyo durante este año a las escuelas fue superior a los 23 mil millones de pesos Montos que dice el comunicado: 23 mil millones de pesos, 700 mil pesos, 800 mil pesos, 900 mil pesos.",
-   "url": "https://www.gob.mx/sep/prensa/boletin-442-con-la-escuela-es-nuestra-sep-rehabilito-a-mas-de-73-mil-planteles-en-2026-en-beneficio-de-8-8-millones-de-estudiantes",
-   "url2": "",
-   "angulo": "Esperar confirmación oficial antes de publicar.",
-   "fuente": "SEP",
-   "programa": "Boletín 442. Con La Escuela es Nuestra, ",
-   "angs_disp": [
-    "novedad",
-    "quien",
-    "monto"
    ]
   },
   {
@@ -556,6 +556,20 @@
     "monto"
    ]
   },
+  "cartilla-de-derechos-de-las-mujeres-fortalece-la-igualdad-en": {
+   "claves": [
+    "cartilla",
+    "derechos",
+    "mujeres",
+    "fortalece",
+    "igualdad"
+   ],
+   "angs": [
+    "novedad",
+    "quien",
+    "consulta"
+   ]
+  },
   "exhorta-secretaria-de-las-mujeres-a-romper-con-la-desigualda": {
    "claves": [
     "exhorta",
@@ -677,33 +691,9 @@
     "registro",
     "consulta"
    ]
-  },
-  "boletin-442-con-la-escuela-es-nuestra-sep-rehabilito-a-mas-d": {
-   "claves": [
-    "escuela",
-    "nuestra",
-    "rehabilito",
-    "planteles",
-    "2026"
-   ],
-   "angs": [
-    "novedad",
-    "quien",
-    "monto"
-   ]
   }
  },
  "fuentes": [
-  {
-   "n": "Becas Benito Juárez",
-   "ok": true,
-   "n_items": 9
-  },
-  {
-   "n": "CONAVI",
-   "ok": true,
-   "n_items": 9
-  },
   {
    "n": "Presidencia",
    "ok": true,
@@ -715,12 +705,12 @@
    "n_items": 9
   },
   {
-   "n": "Mujeres",
+   "n": "Becas Benito Juárez",
    "ok": true,
    "n_items": 9
   },
   {
-   "n": "SEP",
+   "n": "CONAVI",
    "ok": true,
    "n_items": 9
   },
@@ -730,13 +720,23 @@
    "n_items": 9
   },
   {
+   "n": "Mujeres",
+   "ok": true,
+   "n_items": 9
+  },
+  {
    "n": "STPS",
+   "ok": true,
+   "n_items": 9
+  },
+  {
+   "n": "SEP",
    "ok": true,
    "n_items": 9
   }
  ],
- "generado": "2026-12-25T14:11:23.264Z",
+ "generado": "2026-12-25T22:16:12.515Z",
  "duracion_s": 1,
- "run": "51797594506",
+ "run": "51856088563",
  "quien": "Neidy"
 }
